@@ -1,0 +1,107 @@
+{
+  muted: false,
+  fly: false,
+  god: false,
+  nick: "",
+  last_seen: {
+    dim: "minecraft:the_nether",
+    pos: [
+      -1379,
+      66,
+      2579,
+    ],
+    yRot: 51.19336,
+    xRot: 77.400055,
+    time: 1783106206056,
+  },
+  recording: "none",
+  teleport_history: [
+    {
+      dim: "minecraft:the_nether",
+      pos: [
+        96,
+        43,
+        135,
+      ],
+      time: 1783092390521,
+    },
+    {
+      dim: "minecraft:the_nether",
+      pos: [
+        58,
+        36,
+        115,
+      ],
+      time: 1783093162837,
+    },
+    {
+      dim: "minecraft:overworld",
+      pos: [
+        -6715,
+        68,
+        7826,
+      ],
+      time: 1783093525548,
+    },
+    {
+      dim: "minecraft:overworld",
+      pos: [
+        -6588,
+        2,
+        7823,
+      ],
+      time: 1783093822293,
+    },
+    {
+      dim: "minecraft:overworld",
+      pos: [
+        -6644,
+        -53,
+        7752,
+      ],
+      time: 1783095662893,
+    },
+    {
+      dim: "minecraft:overworld",
+      pos: [
+        -6643,
+        -54,
+        7752,
+      ],
+      time: 1783095671143,
+    },
+    {
+      dim: "minecraft:overworld",
+      pos: [
+        -6643,
+        -53,
+        7752,
+      ],
+      time: 1783095681944,
+    },
+    {
+      dim: "minecraft:overworld",
+      pos: [
+        -6643,
+        -54,
+        7752,
+      ],
+      time: 1783095693843,
+    },
+  ],
+  homes: {
+    home: {
+      dim: "minecraft:overworld",
+      pos: [
+        -6461,
+        64,
+        7903,
+      ],
+      yRot: -172.05217,
+      xRot: 5.399901,
+      time: 1783093232770,
+    },
+  },
+  kit_use_times: {
+  },
+}

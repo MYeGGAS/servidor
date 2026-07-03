@@ -1,0 +1,24 @@
+{
+  muted: false,
+  fly: false,
+  god: false,
+  nick: "",
+  last_seen: {
+    dim: "minecraft:the_nether",
+    pos: [
+      -225,
+      92,
+      -179,
+    ],
+    yRot: -85.5002,
+    xRot: 17.700148,
+    time: 1783109831353,
+  },
+  recording: "none",
+  teleport_history: [
+  ],
+  homes: {
+  },
+  kit_use_times: {
+  },
+}

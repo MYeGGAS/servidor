@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:tall_grass": 1,
+      "minecraft:oak_log": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 16771,
+      "minecraft:time_since_rest": 100,
+      "minecraft:fall_one_cm": 1850,
+      "minecraft:walk_one_cm": 1218,
+      "minecraft:total_world_time": 5599,
+      "minecraft:leave_game": 8,
+      "minecraft:fly_one_cm": 19501,
+      "minecraft:damage_taken": 359,
+      "minecraft:play_time": 5599,
+      "minecraft:deaths": 1,
+      "minecraft:jump": 67,
+      "minecraft:time_since_death": 0
+    },
+    "minecraft:killed_by": {
+      "minecraft:creeper": 1
+    }
+  },
+  "DataVersion": 4790
+}

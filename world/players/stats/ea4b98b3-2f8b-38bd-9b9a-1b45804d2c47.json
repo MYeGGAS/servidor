@@ -1,0 +1,72 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:apple": 4,
+      "minecraft:leaf_litter": 1,
+      "minecraft:oak_log": 42,
+      "minecraft:stick": 16,
+      "minecraft:cobblestone": 16,
+      "minecraft:white_wool": 2,
+      "minecraft:mutton": 3,
+      "minecraft:leather": 1,
+      "minecraft:crafting_table": 2,
+      "minecraft:oak_sapling": 29,
+      "minecraft:beef": 6,
+      "minecraft:raw_iron": 3
+    },
+    "minecraft:used": {
+      "minecraft:wooden_axe": 16,
+      "minecraft:crafting_table": 2,
+      "minecraft:apple": 1,
+      "minecraft:wooden_pickaxe": 15,
+      "minecraft:oak_sapling": 29,
+      "minecraft:stone_pickaxe": 1
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 2,
+      "minecraft:crafting_table": 2,
+      "minecraft:leaf_litter": 2,
+      "minecraft:oak_log": 34,
+      "minecraft:iron_ore": 1,
+      "minecraft:stone": 15
+    },
+    "minecraft:dropped": {
+      "minecraft:leaf_litter": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 2,
+      "minecraft:time_since_rest": 12010,
+      "minecraft:walk_one_cm": 73222,
+      "minecraft:leave_game": 4,
+      "minecraft:walk_under_water_one_cm": 67,
+      "minecraft:mob_kills": 4,
+      "minecraft:damage_taken": 47,
+      "minecraft:play_time": 12010,
+      "minecraft:damage_dealt": 360,
+      "minecraft:jump": 105,
+      "minecraft:time_since_death": 12010,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 3231,
+      "minecraft:fall_one_cm": 975,
+      "minecraft:total_world_time": 12010,
+      "minecraft:swim_one_cm": 1972,
+      "minecraft:fly_one_cm": 5299,
+      "minecraft:walk_on_water_one_cm": 329,
+      "minecraft:crouch_one_cm": 3424,
+      "minecraft:sneak_time": 2015
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 4,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:oak_planks": 12,
+      "minecraft:stone_pickaxe": 1,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:killed": {
+      "minecraft:sheep": 2,
+      "minecraft:cow": 2
+    }
+  },
+  "DataVersion": 4790
+}

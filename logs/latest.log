@@ -1,0 +1,1219 @@
+[15:42:34] [main/INFO]: Loading Minecraft 26.1.2 with Fabric Loader 0.19.3
+[15:42:34] [main/INFO]: Mappings not present!
+[15:42:34] [main/INFO]: Loading 149 mods:
+	- almanac 1.6.2
+	   \-- cloth-config 26.1.154
+	        \-- cloth-basic-math 0.6.1
+	- alternate-current 1.9.0
+	- async 0.2.2+alpha-26.1.2
+	   |-- com_axalotl_async_api 1.0.1
+	   \-- fabric-permissions-api-v0 0.7.0
+	- c2me 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-base 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-client-uncapvd 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-fixes-chunkio-threading-issues 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-fixes-general-threading-issues 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-fixes-worldgen-threading-issues 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-fixes-worldgen-vanilla-bugs 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-notickvd 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-opts-allocs 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-opts-chunkio 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-opts-dfc 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-opts-math 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-opts-natives-math 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-opts-scheduling 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-opts-worldgen-general 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-opts-worldgen-vanilla 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-rewrites-chunk-serializer 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-rewrites-chunk-system 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-rewrites-chunkio 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-server-utils 0.3.7+alpha.0.65+26.1.2
+	   |-- c2me-threading-lighting 0.3.7+alpha.0.65+26.1.2
+	   |-- com_ibm_async_asyncutil 0.1.0
+	   |-- io_reactivex_rxjava3_rxjava 3.1.12
+	   |-- mixinsquared 0.3.7-beta.1
+	   |-- net_objecthunter_exp4j 0.4.8
+	   |-- org_jctools_jctools-core 4.0.5
+	   \-- org_reactivestreams_reactive-streams 1.0.4
+	- chunky 1.4.58
+	- fabric-api 0.154.0+26.1.2
+	   |-- fabric-api-base 2.0.3+ece063234c
+	   |-- fabric-api-lookup-api-v1 2.0.12+d5a053b64c
+	   |-- fabric-biome-api-v1 18.0.5+2fa62b4e4c
+	   |-- fabric-block-api-v1 3.0.2+ec56b6014c
+	   |-- fabric-block-getter-api-v2 2.0.6+ec56b6014c
+	   |-- fabric-command-api-v2 3.0.5+e2bdee784c
+	   |-- fabric-content-registries-v0 11.2.1+76b0b6bb4c
+	   |-- fabric-convention-tags-v2 4.6.2+4f11f7994c
+	   |-- fabric-crash-report-info-v1 1.0.3+9f78a5a84c
+	   |-- fabric-creative-tab-api-v1 5.0.11+d871b99e4c
+	   |-- fabric-data-attachment-api-v1 2.2.9+44a0bd1d4c
+	   |-- fabric-data-generation-api-v1 24.3.2+574cf22d4c
+	   |-- fabric-debug-api-v1 1.0.1+c792624d4c
+	   |-- fabric-dimensions-v1 5.1.6+9cbf5da54c
+	   |-- fabric-entity-events-v1 5.0.2+e2bdee784c
+	   |-- fabric-events-interaction-v0 5.2.2+07b380be4c
+	   |-- fabric-game-rule-api-v1 4.0.5+d871b99e4c
+	   |-- fabric-item-api-v1 14.2.0+a2a3a8914c
+	   |-- fabric-key-mapping-api-v1 2.0.4+e2bdee784c
+	   |-- fabric-lifecycle-events-v1 4.1.1+df84eb3d4c
+	   |-- fabric-loot-api-v3 3.0.12+00a1fba64c
+	   |-- fabric-menu-api-v1 2.0.14+d871b99e4c
+	   |-- fabric-message-api-v1 7.0.5+dae8ce3e4c
+	   |-- fabric-model-loading-api-v1 8.0.10+c80601bb4c
+	   |-- fabric-networking-api-v1 6.3.1+554860db4c
+	   |-- fabric-object-builder-api-v1 23.1.0+abb459f14c
+	   |-- fabric-particles-v1 5.0.15+b61fef434c
+	   |-- fabric-permission-api-v1 1.0.1+c3369b134c
+	   |-- fabric-recipe-api-v1 9.0.16+be4b75ae4c
+	   |-- fabric-registry-sync-v0 7.1.0+2fa62b4e4c
+	   |-- fabric-renderer-api-v1 13.0.7+c80601bb4c
+	   |-- fabric-renderer-indigo 8.1.4+1403e82c4c
+	   |-- fabric-rendering-fluids-v1 6.0.1+d871b99e4c
+	   |-- fabric-rendering-v1 23.3.0+e9207d814c
+	   |-- fabric-resource-conditions-api-v1 6.1.0+83dd0ba34c
+	   |-- fabric-resource-loader-v0 3.3.17+4fc5413f4c
+	   |-- fabric-resource-loader-v1 2.0.10+7c44c7324c
+	   |-- fabric-screen-api-v1 5.1.0+981dd9b24c
+	   |-- fabric-serialization-api-v1 2.0.3+11a26f314c
+	   |-- fabric-sound-api-v1 2.0.4+11a26f314c
+	   |-- fabric-tag-api-v1 2.1.1+371cf5db4c
+	   |-- fabric-transfer-api-v1 8.0.6+357ea7334c
+	   \-- fabric-transitive-access-wideners-v1 8.1.2+e9207d814c
+	- fabric-language-kotlin 1.13.12+kotlin.2.4.0
+	   |-- org_jetbrains_kotlin_kotlin-reflect 2.4.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib 2.4.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.4.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.4.0
+	   |-- org_jetbrains_kotlinx_atomicfu-jvm 0.33.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.8.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.9.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.9.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.11.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.11.0
+	   \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.11.0
+	- fabricloader 0.19.3
+	   \-- mixinextras 0.5.4
+	- ftbessentials 26.1.2.4
+	- ftblibrary 26.1.2.6
+	   \-- de_marhali_json5-java 3.0.0
+	- geyser-fabric 2.10.1-SNAPSHOT
+	   |-- cloud 2.0.0-beta.16
+	   |    |-- io_leangen_geantyref_geantyref 1.3.15
+	   |    |-- org_incendo_cloud-brigadier 2.0.0-beta.15
+	   |    |-- org_incendo_cloud-core 2.0.0
+	   |    |-- org_incendo_cloud-minecraft-modded-common 2.0.0-beta.16
+	   |    \-- org_incendo_cloud-services 2.0.0
+	   |-- com_google_code_findbugs_jsr305 3.0.2
+	   |-- com_google_errorprone_error_prone_annotations 2.27.0
+	   |-- com_google_j2objc_j2objc-annotations 1.3
+	   |-- com_nukkitx_natives 1.0.3
+	   |-- fabric-permissions-api-v0 0.7.0
+	   |-- io_airlift_aircompressor 0.27
+	   |-- io_netty_netty-codec-haproxy 4.2.7
+	   |-- net_jodah_expiringmap 0.5.10
+	   |-- net_kyori_adventure-api 4.25.0
+	   |-- net_kyori_adventure-key 4.25.0
+	   |-- net_kyori_adventure-nbt 4.25.0
+	   |-- net_kyori_adventure-text-serializer-commons 4.25.0
+	   |-- net_kyori_adventure-text-serializer-gson 4.25.0
+	   |-- net_kyori_adventure-text-serializer-json 4.25.0
+	   |-- net_kyori_adventure-text-serializer-json-legacy-impl 4.25.0
+	   |-- net_kyori_adventure-text-serializer-legacy 4.25.0
+	   |-- net_kyori_adventure-text-serializer-plain 4.25.0
+	   |-- net_kyori_examination-api 1.3.0
+	   |-- net_kyori_examination-string 1.3.0
+	   |-- net_kyori_option 1.1.0
+	   |-- net_lenni0451_commons_gson 1.9.0
+	   |-- net_lenni0451_commons_httpclient 1.9.0
+	   |-- net_raphimc_minecraftauth 5.0.0
+	   |-- org_bitbucket_b_c_jose4j 0.9.6
+	   |-- org_bstats_bstats-base 3.1.0
+	   |-- org_cloudburstmc_math_api 2.0
+	   |-- org_cloudburstmc_math_immutable 2.0
+	   |-- org_cloudburstmc_nbt 3.0.4
+	   |-- org_geysermc_api_base-api 1.0.3
+	   |-- org_geysermc_cumulus_cumulus 1.1.2
+	   |-- org_geysermc_event_events 1.1-SNAPSHOT
+	   |-- org_java-websocket_java-websocket 1.5.1
+	   |-- org_jetbrains_annotations 24.0.0
+	   |-- org_jspecify_jspecify 1.0.0
+	   |-- org_lanternpowered_lmbda 2.0.0
+	   \-- org_yaml_snakeyaml 2.2
+	- java 25
+	- jei 29.6.2.38
+	- letmedespawn 1.6.2
+	- lithium 0.24.1+mc26.1.2
+	- minecraft 26.1.2
+	- modernfix 5.27.5-build.2
+	- nochatreports 26.1-v2.19.0
+	- skinrestorer 2.8.1+26.1-fabric
+	   \-- org_mineskin_java-client 3.2.1-SNAPSHOT
+	- spark 1.10.172
+	   \-- fabric-permissions-api-v0 0.7.0
+	- tt20 0.8.0
+	- veinminer 2.10.3
+	   |-- de_miraculixx_core 2.10.3
+	   |-- de_miraculixx_veinminer-common 2.10.3
+	   \-- fabric-permissions-api-v0 0.7.0
+	- zfastnoise 1.0.29-ocl+26.1.2
+	   |-- com_electronwill_night-config_core 3.8.3
+	   \-- com_electronwill_night-config_toml 3.8.3
+[15:42:35] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/workspaces/servidor/libraries/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[15:42:35] [main/INFO]: Compatibility level set to JAVA_25
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.base.mixin
+[15:42:35] [main/INFO]: Global Executor Parallelism: 3 configured, 3 evaluated, 3 default evaluated
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.fixes.chunkio.threading_issues.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.fixes.general.threading_issues.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.fixes.worldgen.threading_issues.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.fixes.worldgen.vanilla_bugs.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.notickvd.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.opts.allocs.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.opts.chunkio.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.opts.dfc.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.opts.math.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.opts.natives_math.mixin
+[15:42:35] [main/INFO]: Attempting to call native library. If your game crashes right after this point, native acceleration may not be available for your system.
+[15:42:35] [main/INFO]: Detected maximum supported ISA target: AVX2
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.opts.scheduling.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.opts.worldgen.general.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.opts.worldgen.vanilla.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.rewrites.chunk_serializer.mixin
+[15:42:35] [main/INFO]: Disabling com.ishland.c2me.rewrites.chunk_serializer.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.rewrites.chunksystem.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.rewrites.chunkio.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.server.utils.mixin
+[15:42:35] [main/INFO]: Initializing com.ishland.c2me.threading.lighting.mixin
+[15:42:35] [main/INFO]: Loaded configuration file for Lithium: 168 options available, 1 override(s) found.
+[15:42:35] [main/INFO]: Loaded configuration file for ModernFix 5.27.5-build.2: 75 options available, 4 override(s) found
+[15:42:35] [main/WARN]: Option 'mixin.perf.release_protochunks' overriden (by mods [c2me]) to 'false'
+[15:42:35] [main/WARN]: Option 'mixin.bugfix.paper_chunk_patches' overriden (by mods [c2me]) to 'false'
+[15:42:35] [main/WARN]: Option 'mixin.perf.cache_strongholds' overriden (by mods [c2me]) to 'false'
+[15:42:35] [main/WARN]: Option 'mixin.bugfix.chunk_deadlock' overriden (by mods [c2me]) to 'false'
+[15:42:35] [main/INFO]: Applying Nashorn fix
+[15:42:35] [main/WARN]: Reference map 'modernfix.refmap.json' for modernfix-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:42:35] [main/WARN]: Reference map 'modernfix.refmap.json' for modernfix-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:42:35] [main/WARN]: Reference map 'nochatreports.refmap.json' for mixins/common/nochatreports.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:42:35] [main/WARN]: Reference map 'skinrestorer.refmap.json' for skinrestorer.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:42:35] [main/WARN]: Reference map 'skinrestorer.refmap.json' for skinrestorer.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:42:36] [main/WARN]: Error loading class: ca/spottedleaf/starlight/common/thread/SchedulingUtil (java.lang.ClassNotFoundException: ca/spottedleaf/starlight/common/thread/SchedulingUtil)
+[15:42:36] [main/WARN]: Error loading class: de/siphalor/amecs/key_modifiers/impl/AmecsKeyModifiersEarlyInit (java.lang.ClassNotFoundException: de/siphalor/amecs/key_modifiers/impl/AmecsKeyModifiersEarlyInit)
+[15:42:36] [main/WARN]: @Mixin target de.siphalor.amecs.key_modifiers.impl.AmecsKeyModifiersEarlyInit was not found jei.mixins.json:AmecsKeyModifiersEarlyInitMixin from mod jei
+[15:42:36] [main/INFO]: Force-disabling mixin 'alloc.chunk_random.LevelMixin' as rule 'mixin.alloc.chunk_random' (added by mods [async]) disables it and children
+[15:42:36] [main/INFO]: Force-disabling mixin 'alloc.chunk_random.ServerLevelMixin' as rule 'mixin.alloc.chunk_random' (added by mods [async]) disables it and children
+[15:42:36] [main/WARN]: Error loading class: com/ishland/c2me/opts/accel/opencl/common/gen/CLServerBatchedBiomeNoiseContext (java.lang.ClassNotFoundException: com/ishland/c2me/opts/accel/opencl/common/gen/CLServerBatchedBiomeNoiseContext)
+[15:42:36] [main/WARN]: @Mixin target com.ishland.c2me.opts.accel.opencl.common.gen.CLServerBatchedBiomeNoiseContext was not found zfastnoise.ocl.mixins.json:CLServerBatchedBiomeNoiseContextMixin from mod zfastnoise
+[15:42:37] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.4).
+[15:42:37] [main/INFO]: ModernFix reached bootstrap stage (4.390 s after launch)
+[15:42:38] [main/WARN]: Cancelled mixin com.ishland.c2me.fixes.worldgen.threading_issues.mixin.threading_detections.random_instances.MixinWorld. Check debug logs for more information.
+[15:42:40] [main/WARN]: Method overwrite conflict for getTemperature in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
+[15:42:44] [main/INFO]: Vanilla bootstrap took 6941 milliseconds
+[15:42:44] [main/INFO]: Almanac Fabric config reloaded, cache cleared
+[15:42:44] [main/INFO]: Almanac Fabric config initialized
+[15:42:44] [main/INFO]: Almanac initialized
+[15:42:44] [main/INFO]: Initializing Async...
+[15:42:44] [main/INFO]: Initializing Async Config...
+[15:42:44] [main/INFO]: Configuration saved.
+[15:42:44] [main/INFO]: Configuration loaded.
+[15:42:44] [main/INFO]: Async Initialized Successfully!
+[15:42:45] [main/INFO]: Loading extensions...
+[15:42:45] [main/INFO]: Loaded 0 extension(s)
+[15:42:46] [main/INFO]: Starting TT20...
+[15:42:46] [ForkJoinPool.commonPool-worker-1/INFO]: (TT20) Checking for updates...
+[15:42:46] [main/INFO]: Veinminer Version: 2.10.3 (fabric)
+[15:42:46] [main/INFO]: Hello Fabric world!
+[15:42:47] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[15:42:47] [main/INFO]: Found new data pack file/veinminer-1.3.4.zip, loading it automatically
+[15:42:47] [DefaultDispatcher-worker-1/INFO]: veinminer is up to date
+[15:42:53] [main/INFO]: Loaded 3627 recipes
+[15:42:53] [main/ERROR]: Failed to load function stm:silk_touch_effect
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 3: Malformed 'minecraft:enchantments' component: 'Not a number; Failed to get element minecraft:levels missed input: {levels:{"minecraft:silk_touch":1}}' at position 75: ...hantments=<--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1750)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1742)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1659)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 3: Malformed 'minecraft:enchantments' component: 'Not a number; Failed to get element minecraft:levels missed input: {levels:{"minecraft:silk_touch":1}}' at position 75: ...hantments=<--[HERE]
+	at knot//net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80)
+	at knot//net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	... 8 more
+[15:42:53] [main/ERROR]: Failed to load function stm:fortune_effect
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Can't parse function line 1: 'execute if block ~ ~ ~ air run return fail'
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1750)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1742)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1659)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.lang.IllegalArgumentException: Can't parse function line 1: 'execute if block ~ ~ ~ air run return fail'
+	at knot//net.minecraft.commands.functions.FunctionBuilder.addMacro(FunctionBuilder.java:49)
+	at knot//net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:75)
+	at knot//net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	... 8 more
+Caused by: java.lang.IllegalArgumentException: No variables in macro
+	at knot//net.minecraft.commands.functions.StringTemplate.fromString(StringTemplate.java:36)
+	at knot//net.minecraft.commands.functions.FunctionBuilder.addMacro(FunctionBuilder.java:47)
+	... 11 more
+[15:42:53] [main/INFO]: Loaded 1706 advancements
+[15:42:53] [main/WARN]: Initial datapack load took 5.659 s
+[15:42:53] [main/INFO]: Applied 0 biome modifications to 0 of 73 new biomes in 2.999 ms
+[15:42:53] [Server thread/INFO]: Async Setting up thread-pool...
+[15:42:53] [Server thread/INFO]: Initialized Pool with 4 threads
+[15:42:53] [Server thread/INFO]: Starting background profiler...
+[15:42:53] [Server thread/WARN]: No player list available!
+[15:42:53] [Server thread/INFO]: Starting minecraft server version 26.1.2
+[15:42:53] [Server thread/INFO]: Loading properties
+[15:42:53] [Server thread/INFO]: Default game type: SURVIVAL
+[15:42:53] [Server thread/INFO]: Generating keypair
+[15:42:53] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25565
+[15:42:54] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:42:54] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:42:54] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:42:54] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:42:54] [Server thread/INFO]: Preparing level "world"
+[15:42:54] [Server thread/WARN]: Cancelled mixin com.axalotl.async.common.mixin.vmp.VMPChunkMapMixin. Check debug logs for more information.
+[15:42:54] [Server thread/WARN]: Cancelled mixin com.ishland.c2me.fixes.general.threading_issues.mixin.asynccatchers.MixinThreadedAnvilChunkStorage. Check debug logs for more information.
+[15:42:54] [Server thread/INFO]: [STDOUT]: Density function compilation finished in 432.8 ms
+[15:42:54] [Server thread/INFO]: Using TheSpeedyObjectFactory without Unsafe
+[15:42:55] [Server thread/INFO]: [STDOUT]: Density function compilation finished in 164.4 ms
+[15:42:55] [Server thread/INFO]: [STDOUT]: Density function compilation finished in 25.18 ms
+[15:42:55] [Server thread/INFO]: Loading 0 persistent chunks...
+[15:42:55] [Server thread/INFO]: Preparing spawn area: 100%
+[15:42:55] [Server thread/INFO]: Time elapsed: 25 ms
+[15:42:55] [Server thread/INFO]: Done (1.673s)! For help, type "help"
+[15:42:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[15:42:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[15:42:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[15:42:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[15:42:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:42:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:42:56] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[15:42:56] [Server thread/WARN]: Dedicated server took 22.727 seconds to load
+[15:42:56] [Server thread/INFO]: ******************************************
+[15:42:56] [Server thread/INFO]: 
+[15:42:56] [Server thread/INFO]: Loading Geyser version 2.10.1-b1177 (git-master-232f873)
+[15:42:56] [Server thread/INFO]: 
+[15:42:56] [Server thread/INFO]: ******************************************
+[15:43:00] [Server thread/ERROR]: XBOX AUTHENTICATION IS DISABLED ON THIS GEYSER INSTANCE!
+[15:43:00] [Server thread/ERROR]: While this allows using Bedrock edition proxies, it also opens up the ability for hackers to connect with any username they choose.
+[15:43:00] [Server thread/ERROR]: To change this, set "disable-xbox-auth" to "false" in Geyser's config file.
+[15:43:00] [GeyserServer-3-1/INFO]: Started Geyser on 127.0.0.2:19132
+[15:43:00] [Server thread/INFO]: Done (4.1s)! Run /geyser help for help!
+[15:43:00] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4224ms or 84 ticks behind
+[15:43:00] [Server thread/INFO]: [Server] Veinminer Loaded!
+[15:43:05] [Server thread/INFO]: Reloading!
+[15:43:08] [Server thread/INFO]: Loaded 3627 recipes
+[15:43:08] [Server thread/ERROR]: Failed to load function stm:silk_touch_effect
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 3: Malformed 'minecraft:enchantments' component: 'Not a number; Failed to get element minecraft:levels missed input: {levels:{"minecraft:silk_touch":1}}' at position 75: ...hantments=<--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1750)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1742)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1659)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 3: Malformed 'minecraft:enchantments' component: 'Not a number; Failed to get element minecraft:levels missed input: {levels:{"minecraft:silk_touch":1}}' at position 75: ...hantments=<--[HERE]
+	at knot//net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80)
+	at knot//net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	... 8 more
+[15:43:08] [Server thread/ERROR]: Failed to load function stm:fortune_effect
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Can't parse function line 1: 'execute if block ~ ~ ~ air run return fail'
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791)
+	at knot//net.minecraft.server.packs.resources.SimpleReloadInstance.lambda$prepareTasks$1(SimpleReloadInstance.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1750)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.compute(ForkJoinTask.java:1742)
+	at java.base/java.util.concurrent.ForkJoinTask$InterruptibleTask.exec(ForkJoinTask.java:1659)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.lang.IllegalArgumentException: Can't parse function line 1: 'execute if block ~ ~ ~ air run return fail'
+	at knot//net.minecraft.commands.functions.FunctionBuilder.addMacro(FunctionBuilder.java:49)
+	at knot//net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:75)
+	at knot//net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	... 8 more
+Caused by: java.lang.IllegalArgumentException: No variables in macro
+	at knot//net.minecraft.commands.functions.StringTemplate.fromString(StringTemplate.java:36)
+	at knot//net.minecraft.commands.functions.FunctionBuilder.addMacro(FunctionBuilder.java:47)
+	... 11 more
+[15:43:08] [Server thread/INFO]: Loaded 1706 advancements
+[15:43:08] [Server thread/INFO]: [Server] Veinminer Loaded!
+[15:43:11] [Server thread/INFO]: jpbortolio[/127.184.238.93:57627] logged in with entity id 114 at (-6543.51125759916, 64.0, 7772.058136745408)
+[15:43:11] [Server thread/INFO]: jpbortolio joined the game
+[15:43:11] [SkinRestorer-Fetch-2/WARN]: Failed to fetch skin 'mojang:Doomslayer782'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[15:43:14] [Server thread/INFO]: Doomslayer782[/127.184.238.93:46041] logged in with entity id 437 at (-116.82893054416765, 69.0, 1017.2813788267166)
+[15:43:14] [Server thread/INFO]: Doomslayer782 joined the game
+[15:43:20] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5484ms or 109 ticks behind
+[15:43:35] [Server thread/INFO]: Incorrect argument for command
+[15:43:35] [Server thread/INFO]: bossbar bossbar set minecraft:server players<--[HERE]
+[15:43:37] [Server thread/INFO]: Custom bossbar [IFMINE_SERVER] no longer has any players
+[15:44:07] [Server thread/INFO]: Custom bossbar [IFMINE_SERVER] now has 2 player(s): jpbortolio, Doomslayer782
+[15:45:24] [Server thread/INFO]: jpbortolio was burned to a crisp while fighting Zombie
+[15:47:47] [Server thread/INFO]: [Doomslayer782: Applied enchantment Efficiency V to Doomslayer782's item]
+[15:50:20] [Server thread/INFO]: jpbortolio was shot by Skeleton
+[15:50:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-90, y=63, z=1008} BlockPos{x=-90, y=63, z=1007}
+[15:50:47] [SkinRestorer-Fetch-3/WARN]: Failed to fetch skin 'mojang:Miguelcagao'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[15:50:48] [Server thread/INFO]: Miguelcagao (452d45f0-4a92-33ea-bcc2-0d8dfb128c08) lost connection: Disconnected
+[15:51:15] [SkinRestorer-Fetch-4/WARN]: Failed to fetch skin 'mojang:Miguelcagao'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[15:51:15] [Server thread/INFO]: Miguelcagao (452d45f0-4a92-33ea-bcc2-0d8dfb128c08) lost connection: Disconnected
+[15:51:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-86, y=62, z=1010} BlockPos{x=-87, y=63, z=1011}
+[15:53:07] [SkinRestorer-Fetch-5/WARN]: Failed to fetch skin 'mojang:Miguelcagao'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[15:53:07] [Server thread/INFO]: Miguelcagao (452d45f0-4a92-33ea-bcc2-0d8dfb128c08) lost connection: Disconnected
+[15:53:53] [SkinRestorer-Fetch-6/WARN]: Failed to fetch skin 'mojang:Miguelcagao'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[15:53:54] [Server thread/INFO]: Miguelcagao (452d45f0-4a92-33ea-bcc2-0d8dfb128c08) lost connection: Disconnected
+[15:54:26] [Server thread/INFO]: jake61433[/127.184.238.93:45387] logged in with entity id 6428 at (-2137.300000011921, 83.0, 101.13175756739113)
+[15:54:26] [Server thread/INFO]: jake61433 joined the game
+[15:57:48] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 10829ms or 216 ticks behind
+[15:57:48] [Server thread/WARN]: jake61433 moved too quickly! -8.059459762304868,0.0,6.071715926773962
+[15:58:34] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-802, y=64, z=958} BlockPos{x=-801, y=65, z=958}
+[15:59:26] [Server thread/INFO]: jpbortolio has made the advancement [Hellish Paradise]
+[15:59:54] [Server thread/INFO]: jpbortolio burned to death
+[16:01:32] [Server thread/WARN]: jake61433 moved too quickly! 9.632861392498853,2.5009966402674735,2.7338889971375124
+[16:01:45] [Server thread/INFO]: jpbortolio lost connection: Disconnected
+[16:01:45] [Server thread/INFO]: jpbortolio left the game
+[16:02:25] [Server thread/INFO]: jake61433 lost connection: Disconnected
+[16:02:25] [Server thread/INFO]: jake61433 left the game
+[16:07:07] [Server thread/INFO]: <Doomslayer782> omg
+[16:11:52] [SkinRestorer-Fetch-8/WARN]: Failed to fetch skin 'mojang:Kadu_xp2'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[16:11:53] [Server thread/INFO]: Kadu_xp2 (cd48fb1e-6d21-3697-ae6c-fbdc0680be01) lost connection: Disconnected
+[16:12:21] [SkinRestorer-Fetch-9/WARN]: Failed to fetch skin 'mojang:Kadu_xp2'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[16:12:21] [Server thread/INFO]: Kadu_xp2 (cd48fb1e-6d21-3697-ae6c-fbdc0680be01) lost connection: Disconnected
+[16:12:44] [SkinRestorer-Fetch-10/WARN]: Failed to fetch skin 'mojang:Kadu_xp2'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[16:12:45] [Server thread/INFO]: Kadu_xp2 (cd48fb1e-6d21-3697-ae6c-fbdc0680be01) lost connection: Disconnected
+[16:15:20] [Server thread/INFO]: jpbortolio (fa41056a-677b-3c0f-ae03-e712fa43caf2) lost connection: Disconnected
+[16:15:50] [Server thread/INFO]: Doomslayer782 lost connection: Disconnected
+[16:15:50] [Server thread/INFO]: Doomslayer782 left the game
+[16:16:16] [Server thread/INFO]: jpbortolio[/127.255.50.89:36111] logged in with entity id 14472 at (-678.3000000119209, 63.0, 915.6999999880791)
+[16:16:16] [Server thread/INFO]: jpbortolio joined the game
+[16:17:12] [SkinRestorer-Fetch-13/WARN]: Failed to fetch skin 'mojang:Kadu_xp2'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[16:17:42] [Server thread/INFO]: Kadu_xp2 (cd48fb1e-6d21-3697-ae6c-fbdc0680be01) lost connection: Disconnected
+[16:21:01] [Server thread/INFO]: jpbortolio burned to death
+[16:21:09] [Server thread/INFO]: jpbortolio tried to swim in lava
+[16:21:20] [Server thread/INFO]: jpbortolio burned to death
+[16:21:32] [Server thread/INFO]: jpbortolio burned to death
+[16:27:56] [SkinRestorer-Fetch-14/WARN]: Failed to fetch skin 'mojang:Kadu_xp2'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[16:27:59] [Server thread/INFO]: Kadu_xp2[/127.54.187.192:40565] logged in with entity id 17146 at (453.69999998807907, 134.0, -1184.300000011921)
+[16:27:59] [Server thread/INFO]: Kadu_xp2 joined the game
+[16:27:59] [Server thread/INFO]: player data for cd48fb1e-6d21-3697-ae6c-fbdc0680be01 doesn't exist yet, will create
+[16:32:08] [Server thread/INFO]: <Kadu_xp2> eae jp
+[16:32:11] [Server thread/INFO]: <Kadu_xp2> boa tarde
+[16:44:52] [Async-Tick-Pool-Thread-1/INFO]: jpbortolio was blown up by Creeper
+[16:54:46] [Server thread/INFO]: Named entity Slime['Toxic Slime'/25178, l='ServerLevel[world]', x=-585.50, y=-20.00, z=1154.20] died: Toxic Slime was killed
+[16:55:36] [Async-Tick-Pool-Thread-2/INFO]: jpbortolio was slain by Wither Skeleton
+[16:55:44] [Server thread/INFO]: <Kadu_xp2> nether ja?
+[16:55:58] [SkinRestorer-Fetch-15/WARN]: Failed to fetch skin 'mojang:Miguelcagao'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[16:56:00] [Server thread/INFO]: Miguelcagao (452d45f0-4a92-33ea-bcc2-0d8dfb128c08) lost connection: Disconnected
+[16:56:01] [Server thread/INFO]: <jpbortolio> 3 vezes ja
+[16:56:06] [Server thread/INFO]: <Kadu_xp2> orra
+[16:56:13] [Server thread/INFO]: Named entity Slime['Toxic Slime'/26549, l='ServerLevel[world]', x=-673.28, y=-20.00, z=1206.42] died: Toxic Slime was killed
+[16:57:34] [Server thread/INFO]: Kadu_xp2 has made the advancement [Sweet Dreams]
+[16:58:09] [Server thread/INFO]: Named entity WitherSkeleton['Headless Warrior'/27246, l='ServerLevel[world]', x=-699.56, y=51.00, z=1238.73] died: Headless Warrior was slain by jpbortolio
+[16:58:12] [Async-Tick-Pool-Thread-3/INFO]: Named entity WitherSkeleton['Headless Warrior'/27279, l='ServerLevel[world]', x=-623.65, y=41.00, z=1324.35] died: Headless Warrior was slain by Piglin Brute
+[16:58:20] [Async-Tick-Pool-Thread-1/INFO]: Named entity WitherSkeleton['Headless Warrior'/27280, l='ServerLevel[world]', x=-622.35, y=40.36, z=1321.35] died: Headless Warrior was slain by Piglin Brute
+[16:58:29] [Server thread/INFO]: Named entity WitherSkeleton['Headless Warrior'/27363, l='ServerLevel[world]', x=-667.03, y=53.00, z=1278.73] died: Headless Warrior was slain by jpbortolio
+[16:58:32] [Server thread/INFO]: Named entity WitherSkeleton['Headless Warrior'/27364, l='ServerLevel[world]', x=-668.43, y=53.00, z=1279.38] died: Headless Warrior was slain by jpbortolio
+[16:58:38] [Server thread/INFO]: Named entity WitherSkeleton['Headless Warrior'/27169, l='ServerLevel[world]', x=-663.70, y=53.00, z=1281.50] died: Headless Warrior was slain by jpbortolio
+[16:58:44] [Async-Tick-Pool-Thread-1/INFO]: Named entity WitherSkeleton['Headless Warrior'/27538, l='ServerLevel[world]', x=-637.54, y=33.36, z=1341.37] died: Headless Warrior was slain by Piglin Brute
+[16:58:50] [Server thread/INFO]: Named entity WitherSkeleton['Headless Warrior'/27401, l='ServerLevel[world]', x=-645.55, y=58.00, z=1293.63] died: Headless Warrior was slain by jpbortolio
+[16:59:08] [Async-Tick-Pool-Thread-3/INFO]: Named entity WitherSkeleton['Headless Warrior'/27624, l='ServerLevel[world]', x=-615.57, y=36.00, z=1341.41] died: Headless Warrior was slain by Piglin Brute
+[16:59:09] [Async-Tick-Pool-Thread-1/INFO]: Named entity WitherSkeleton['Withered Scientist'/26671, l='ServerLevel[world]', x=-614.66, y=36.00, z=1341.54] died: Withered Scientist was slain by Piglin Brute
+[16:59:55] [Async-Tick-Pool-Thread-2/INFO]: Named entity WitherSkeleton['Headless Warrior'/28413, l='ServerLevel[world]', x=-658.34, y=71.00, z=1361.59] died: Headless Warrior was slain by Piglin
+[17:00:02] [Server thread/INFO]: jpbortolio has reached the goal [Alchemical Experiments]
+[17:00:06] [Async-Tick-Pool-Thread-3/INFO]: Named entity WitherSkeleton['Headless Warrior'/28462, l='ServerLevel[world]', x=-664.01, y=71.00, z=1365.54] died: Headless Warrior was slain by Piglin Brute
+[17:00:06] [Server thread/INFO]: Named entity Slime['Toxic Slime'/27862, l='ServerLevel[world]', x=-593.35, y=41.00, z=1344.80] died: Toxic Slime was slain by jpbortolio
+[17:00:19] [Server thread/INFO]: Named entity Slime['Toxic Slime'/27825, l='ServerLevel[world]', x=-593.26, y=36.04, z=1342.92] died: Toxic Slime was slain by jpbortolio
+[17:00:20] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28043, l='ServerLevel[world]', x=-592.27, y=35.43, z=1342.01] died: Toxic Slime was slain by jpbortolio
+[17:00:27] [Server thread/INFO]: Named entity WitherSkeleton['Withered Scientist'/26668, l='ServerLevel[world]', x=-593.05, y=33.00, z=1340.57] died: Withered Scientist was slain by jpbortolio
+[17:00:44] [Async-Tick-Pool-Thread-0/INFO]: Named entity WitherSkeleton['Headless Warrior'/28400, l='ServerLevel[world]', x=-664.27, y=77.00, z=1378.58] died: Headless Warrior was slain by Piglin
+[17:00:45] [Server thread/INFO]: Named entity WitherSkeleton['Withered Scientist'/26672, l='ServerLevel[world]', x=-590.82, y=33.23, z=1338.36] died: Withered Scientist was slain by jpbortolio
+[17:00:48] [Server thread/INFO]: Named entity WitherSkeleton['Withered Scientist'/26669, l='ServerLevel[world]', x=-593.00, y=33.00, z=1340.52] died: Withered Scientist was slain by jpbortolio
+[17:00:54] [Server thread/INFO]: Named entity WitherSkeleton['Withered Scientist'/26679, l='ServerLevel[world]', x=-592.35, y=32.00, z=1341.49] died: Withered Scientist was slain by jpbortolio
+[17:01:00] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28681, l='ServerLevel[world]', x=-597.67, y=33.06, z=1339.46] died: Toxic Slime was slain by jpbortolio
+[17:01:09] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28742, l='ServerLevel[world]', x=-596.56, y=33.00, z=1339.77] died: Toxic Slime was slain by jpbortolio
+[17:01:20] [Server thread/INFO]: Named entity Slime['Toxic Slime'/27772, l='ServerLevel[world]', x=-558.26, y=-20.00, z=1351.00] died: Toxic Slime was killed
+[17:01:28] [Server thread/INFO]: Named entity WitherSkeleton['Withered Scientist'/26670, l='ServerLevel[world]', x=-594.98, y=33.00, z=1346.39] died: Withered Scientist was slain by jpbortolio
+[17:01:30] [Async-Tick-Pool-Thread-3/INFO]: Named entity WitherSkeleton['Headless Warrior'/28669, l='ServerLevel[world]', x=-620.29, y=33.00, z=1329.53] died: Headless Warrior was slain by Piglin
+[17:01:39] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28110, l='ServerLevel[world]', x=-586.15, y=-20.00, z=1394.04] died: Toxic Slime was killed
+[17:01:42] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28183, l='ServerLevel[world]', x=-548.26, y=-20.00, z=1354.26] died: Toxic Slime was killed
+[17:01:58] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28741, l='ServerLevel[world]', x=-563.70, y=34.00, z=1359.72] died: Toxic Slime was slain by jpbortolio
+[17:02:02] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28317, l='ServerLevel[world]', x=-552.94, y=-20.00, z=1239.26] died: Toxic Slime was killed
+[17:02:09] [Server thread/INFO]: Named entity Vex['Restless Spirit'/28384, l='ServerLevel[world]', x=-607.44, y=-20.00, z=1361.55] died: Restless Spirit was killed
+[17:02:12] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28740, l='ServerLevel[world]', x=-563.29, y=34.90, z=1359.33] died: Toxic Slime was slain by jpbortolio
+[17:02:19] [Server thread/INFO]: Named entity WitherSkeleton['Withered Scientist'/26696, l='ServerLevel[world]', x=-564.48, y=33.00, z=1364.27] died: Withered Scientist was slain by jpbortolio
+[17:02:20] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28743, l='ServerLevel[world]', x=-562.95, y=35.00, z=1360.06] died: Toxic Slime was slain by jpbortolio
+[17:02:36] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28651, l='ServerLevel[world]', x=-576.74, y=-20.00, z=1312.26] died: Toxic Slime was killed
+[17:02:52] [Server thread/INFO]: Named entity Slime['Toxic Slime'/28722, l='ServerLevel[world]', x=-562.74, y=-20.00, z=1264.74] died: Toxic Slime was killed
+[17:03:13] [Server thread/INFO]: Named entity Slime['Toxic Slime'/29842, l='ServerLevel[world]', x=-566.08, y=33.83, z=1358.72] died: Toxic Slime was slain by jpbortolio
+[17:03:18] [Server thread/INFO]: Named entity Slime['Toxic Slime'/29015, l='ServerLevel[world]', x=-597.63, y=-20.00, z=1355.51] died: Toxic Slime was killed
+[17:03:32] [Server thread/INFO]: Named entity Slime['Toxic Slime'/29141, l='ServerLevel[world]', x=-556.76, y=-20.00, z=1364.78] died: Toxic Slime was killed
+[17:03:35] [Server thread/INFO]: Named entity Slime['Toxic Slime'/29202, l='ServerLevel[world]', x=-561.26, y=-20.00, z=1331.26] died: Toxic Slime was killed
+[17:03:35] [Server thread/INFO]: Named entity Slime['Toxic Slime'/29203, l='ServerLevel[world]', x=-587.73, y=-20.00, z=1337.26] died: Toxic Slime was killed
+[17:03:45] [Server thread/INFO]: Named entity Slime['Toxic Slime'/29279, l='ServerLevel[world]', x=-562.84, y=-20.00, z=1353.74] died: Toxic Slime was killed
+[17:03:45] [Async-Tick-Pool-Thread-0/INFO]: Named entity WitherSkeleton['Headless Warrior'/30370, l='ServerLevel[world]', x=-648.65, y=48.00, z=1329.09] died: Headless Warrior was slain by Piglin Brute
+[17:03:46] [Async-Tick-Pool-Thread-1/INFO]: Named entity WitherSkeleton['Headless Warrior'/30071, l='ServerLevel[world]', x=-661.95, y=73.00, z=1358.61] died: Headless Warrior was slain by Piglin Brute
+[17:03:55] [Server thread/INFO]: Named entity WitherSkeleton['Headless Warrior'/30070, l='ServerLevel[world]', x=-574.31, y=33.00, z=1381.46] died: Headless Warrior was slain by jpbortolio
+[17:03:58] [Async-Tick-Pool-Thread-2/INFO]: Named entity WitherSkeleton['Headless Warrior'/29985, l='ServerLevel[world]', x=-659.41, y=36.36, z=1334.57] died: Headless Warrior was slain by Piglin Brute
+[17:04:02] [Server thread/INFO]: Named entity Slime['Toxic Slime'/29444, l='ServerLevel[world]', x=-516.32, y=-20.00, z=1306.32] died: Toxic Slime was killed
+[17:04:07] [Async-Tick-Pool-Thread-2/INFO]: Named entity WitherSkeleton['Headless Warrior'/30406, l='ServerLevel[world]', x=-649.52, y=36.00, z=1343.52] died: Headless Warrior was slain by Piglin Brute
+[17:04:14] [Server thread/INFO]: Named entity Slime['Toxic Slime'/29533, l='ServerLevel[world]', x=-640.23, y=-20.00, z=1347.68] died: Toxic Slime was killed
+[17:04:24] [Server thread/INFO]: Named entity Vex['Restless Spirit'/29602, l='ServerLevel[world]', x=-568.80, y=-20.00, z=1430.54] died: Restless Spirit was killed
+[17:04:30] [Async-Tick-Pool-Thread-2/INFO]: Named entity WitherSkeleton['Headless Warrior'/30012, l='ServerLevel[world]', x=-626.82, y=34.00, z=1318.46] died: Headless Warrior was slain by Piglin
+[17:04:33] [Server thread/INFO]: Named entity WitherSkeleton['Withered Scientist'/26677, l='ServerLevel[world]', x=-595.81, y=33.00, z=1377.83] died: Withered Scientist was shot by jpbortolio
+[17:04:36] [Server thread/INFO]: Named entity WitherSkeleton['Withered Scientist'/26676, l='ServerLevel[world]', x=-596.34, y=32.50, z=1378.01] died: Withered Scientist was shot by jpbortolio
+[17:04:41] [Async-Tick-Pool-Thread-3/INFO]: Named entity WitherSkeleton['Headless Warrior'/30698, l='ServerLevel[world]', x=-658.11, y=70.00, z=1351.69] died: Headless Warrior was slain by Piglin Brute
+[17:04:46] [Async-Tick-Pool-Thread-0/INFO]: Named entity WitherSkeleton['Headless Warrior'/30699, l='ServerLevel[world]', x=-664.35, y=73.00, z=1340.66] died: Headless Warrior was slain by Piglin Brute
+[17:04:59] [Server thread/INFO]: Named entity Slime['Toxic Slime'/29826, l='ServerLevel[world]', x=-554.26, y=-20.00, z=1368.26] died: Toxic Slime was killed
+[17:05:02] [Async-Tick-Pool-Thread-1/INFO]: Named entity Slime['Toxic Slime'/30839, l='ServerLevel[world]', x=-585.18, y=40.90, z=1363.49] died: Toxic Slime suffocated in a wall
+[17:05:07] [Server thread/INFO]: Named entity WitherSkeleton['Withered Scientist'/26678, l='ServerLevel[world]', x=-593.65, y=33.00, z=1363.35] died: Withered Scientist was slain by jpbortolio
+[17:05:12] [Server thread/INFO]: Named entity Slime['Toxic Slime'/29925, l='ServerLevel[world]', x=-515.74, y=-20.00, z=1358.26] died: Toxic Slime was killed
+[17:05:21] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30797, l='ServerLevel[world]', x=-597.40, y=33.07, z=1376.80] died: Toxic Slime was slain by jpbortolio
+[17:05:33] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30842, l='ServerLevel[world]', x=-602.75, y=33.00, z=1372.55] died: Toxic Slime was slain by jpbortolio
+[17:05:36] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30841, l='ServerLevel[world]', x=-599.05, y=37.54, z=1376.70] died: Toxic Slime was slain by jpbortolio
+[17:05:42] [Server thread/INFO]: jpbortolio has reached the goal [Apparitions]
+[17:05:42] [Server thread/INFO]: Named entity Vex['Restless Spirit'/30179, l='ServerLevel[world]', x=-600.38, y=36.04, z=1379.60] died: Restless Spirit was slain by jpbortolio
+[17:05:44] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30121, l='ServerLevel[world]', x=-607.29, y=-20.00, z=1345.00] died: Toxic Slime was killed
+[17:05:56] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30237, l='ServerLevel[world]', x=-610.57, y=-20.00, z=1352.66] died: Toxic Slime was killed
+[17:06:11] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30416, l='ServerLevel[world]', x=-676.25, y=-20.00, z=1297.30] died: Toxic Slime was killed
+[17:06:19] [Server thread/INFO]: jpbortolio burned to death
+[17:06:22] [Server thread/INFO]: <jpbortolio> 3 vezes ja
+[17:06:26] [Server thread/INFO]: <jpbortolio> merda
+[17:06:30] [Server thread/INFO]: <Kadu_xp2> kkk
+[17:06:35] [Server thread/INFO]: <Kadu_xp2> azar dms
+[17:06:43] [Server thread/INFO]: Named entity Slime['Toxic Slime'/31912, l='ServerLevel[world]', x=-551.74, y=-20.00, z=1468.02] died: Toxic Slime was killed
+[17:06:47] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30627, l='ServerLevel[world]', x=-571.15, y=-20.00, z=1336.97] died: Toxic Slime was killed
+[17:06:49] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30654, l='ServerLevel[world]', x=-594.85, y=-20.00, z=1373.28] died: Toxic Slime was killed
+[17:06:52] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30682, l='ServerLevel[world]', x=-586.16, y=-20.00, z=1337.26] died: Toxic Slime was killed
+[17:07:00] [Server thread/INFO]: Named entity Slime['Toxic Slime'/31904, l='ServerLevel[world]', x=-544.93, y=-20.00, z=1347.41] died: Toxic Slime was killed
+[17:07:04] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30787, l='ServerLevel[world]', x=-564.26, y=-20.00, z=1356.27] died: Toxic Slime was killed
+[17:07:21] [Server thread/INFO]: Named entity Slime['Toxic Slime'/30884, l='ServerLevel[world]', x=-613.50, y=-20.00, z=1342.01] died: Toxic Slime was killed
+[17:07:33] [Async-Tick-Pool-Thread-1/INFO]: Named entity WitherSkeleton['Headless Warrior'/32279, l='ServerLevel[world]', x=-631.59, y=33.00, z=1341.56] died: Headless Warrior was slain by Piglin Brute
+[17:07:46] [Server thread/INFO]: Named entity Slime['Toxic Slime'/31025, l='ServerLevel[world]', x=-563.26, y=-20.00, z=1374.86] died: Toxic Slime was killed
+[17:08:12] [Server thread/INFO]: Named entity Slime['Toxic Slime'/31960, l='ServerLevel[world]', x=-554.26, y=-20.00, z=1306.26] died: Toxic Slime was killed
+[17:08:22] [Server thread/INFO]: Named entity Slime['Toxic Slime'/31901, l='ServerLevel[world]', x=-576.39, y=-20.00, z=1336.26] died: Toxic Slime was killed
+[17:08:36] [Server thread/INFO]: jpbortolio was doomed to fall
+[17:08:47] [Server thread/INFO]: <Kadu_xp2> tu so morre em men
+[17:08:56] [Server thread/INFO]: <jpbortolio> tem /back
+[17:09:01] [Server thread/INFO]: <Kadu_xp2> sabia n
+[17:09:03] [Server thread/INFO]: <Kadu_xp2> e serio?
+[17:09:13] [Server thread/INFO]: <jpbortolio> eu to aproveitando que quando to com pouca vida eu me mato e volto
+[17:09:23] [Async-Tick-Pool-Thread-1/INFO]: Named entity WitherSkeleton['Headless Warrior'/33339, l='ServerLevel[world]', x=-642.81, y=33.00, z=1322.64] died: Headless Warrior was slain by Piglin Brute
+[17:09:23] [Server thread/INFO]: <Kadu_xp2> eu tinha morrido uma vez com o monte de item ;-;
+[17:09:28] [Server thread/INFO]: <Kadu_xp2> e larguei de mao
+[17:09:32] [Server thread/INFO]: <jpbortolio> coloco hoje
+[17:09:36] [Server thread/INFO]: <Kadu_xp2> a
+[17:09:41] [Server thread/INFO]: <Kadu_xp2> amem
+[17:09:51] [Server thread/INFO]: <Kadu_xp2> boto manter inv n ne
+[17:09:57] [Server thread/INFO]: <jpbortolio> não
+[17:10:06] [Async-Tick-Pool-Thread-0/INFO]: Named entity WitherSkeleton['Headless Warrior'/33737, l='ServerLevel[world]', x=-641.41, y=33.00, z=1321.87] died: Headless Warrior was slain by Piglin
+[17:10:31] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33305, l='ServerLevel[world]', x=-568.53, y=-20.00, z=1387.95] died: Toxic Slime was killed
+[17:10:43] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33349, l='ServerLevel[world]', x=-552.26, y=-20.00, z=1353.93] died: Toxic Slime was killed
+[17:10:45] [Server thread/INFO]: Named entity WitherSkeleton['Headless Warrior'/34006, l='ServerLevel[world]', x=-659.18, y=63.00, z=1333.59] died: Headless Warrior was shot by Piglin
+[17:10:45] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33318, l='ServerLevel[world]', x=-591.79, y=-20.00, z=1317.63] died: Toxic Slime was killed
+[17:10:49] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33332, l='ServerLevel[world]', x=-513.74, y=-20.00, z=1357.26] died: Toxic Slime was killed
+[17:10:58] [Server thread/INFO]: Named entity Slime['Toxic Slime'/32982, l='ServerLevel[world]', x=-563.83, y=-20.00, z=1378.95] died: Toxic Slime was killed
+[17:11:03] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33401, l='ServerLevel[world]', x=-577.57, y=-20.00, z=1353.91] died: Toxic Slime was killed
+[17:11:39] [Server thread/INFO]: Named entity Vex['Restless Spirit'/33629, l='ServerLevel[world]', x=-582.88, y=-20.00, z=1369.56] died: Restless Spirit was killed
+[17:11:39] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33631, l='ServerLevel[world]', x=-598.25, y=-20.00, z=1384.74] died: Toxic Slime was killed
+[17:11:53] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33700, l='ServerLevel[world]', x=-558.19, y=-20.00, z=1395.33] died: Toxic Slime was killed
+[17:12:04] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33751, l='ServerLevel[world]', x=-595.96, y=-20.00, z=1378.01] died: Toxic Slime was killed
+[17:12:04] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33752, l='ServerLevel[world]', x=-564.26, y=-20.00, z=1355.26] died: Toxic Slime was killed
+[17:12:04] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33754, l='ServerLevel[world]', x=-576.74, y=-20.00, z=1388.26] died: Toxic Slime was killed
+[17:12:19] [Async-Tick-Pool-Thread-0/INFO]: Named entity Slime['Toxic Slime'/34771, l='ServerLevel[world]', x=-534.26, y=50.91, z=1335.74] died: Toxic Slime suffocated in a wall
+[17:12:31] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33833, l='ServerLevel[world]', x=-559.26, y=-20.00, z=1358.88] died: Toxic Slime was killed
+[17:12:39] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33912, l='ServerLevel[world]', x=-600.59, y=-20.00, z=1394.74] died: Toxic Slime was killed
+[17:12:39] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33913, l='ServerLevel[world]', x=-581.74, y=-20.00, z=1389.26] died: Toxic Slime was killed
+[17:12:44] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33956, l='ServerLevel[world]', x=-569.26, y=-20.00, z=1383.74] died: Toxic Slime was killed
+[17:12:44] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33957, l='ServerLevel[world]', x=-556.31, y=-20.00, z=1372.13] died: Toxic Slime was killed
+[17:12:44] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33958, l='ServerLevel[world]', x=-585.77, y=-20.00, z=1350.41] died: Toxic Slime was killed
+[17:12:44] [Server thread/INFO]: Named entity Slime['Toxic Slime'/33959, l='ServerLevel[world]', x=-606.26, y=-20.00, z=1357.74] died: Toxic Slime was killed
+[17:13:10] [Server thread/INFO]: Named entity Slime['Toxic Slime'/34143, l='ServerLevel[world]', x=-555.80, y=-20.00, z=1364.10] died: Toxic Slime was killed
+[17:13:19] [Async-Tick-Pool-Thread-1/INFO]: Named entity WitherSkeleton['Headless Warrior'/34808, l='ServerLevel[world]', x=-640.86, y=33.00, z=1332.95] died: Headless Warrior was slain by Piglin Brute
+[17:13:27] [Server thread/INFO]: Named entity Slime['Toxic Slime'/34268, l='ServerLevel[world]', x=-591.26, y=-20.00, z=1296.26] died: Toxic Slime was killed
+[17:13:29] [Server thread/INFO]: Named entity Slime['Toxic Slime'/34290, l='ServerLevel[world]', x=-538.25, y=-20.00, z=1331.91] died: Toxic Slime was killed
+[17:13:48] [Server thread/INFO]: Named entity Slime['Toxic Slime'/34447, l='ServerLevel[world]', x=-583.55, y=-20.00, z=1378.84] died: Toxic Slime was killed
+[17:14:05] [Async-Tick-Pool-Thread-2/INFO]: Named entity Slime['Toxic Slime'/35578, l='ServerLevel[world]', x=-555.26, y=31.84, z=1236.26] died: Toxic Slime suffocated in a wall
+[17:14:07] [Server thread/INFO]: Named entity Slime['Toxic Slime'/35386, l='ServerLevel[world]', x=-571.44, y=33.00, z=1359.32] died: Toxic Slime was shot by jpbortolio
+[17:14:20] [Server thread/INFO]: Named entity Slime['Toxic Slime'/34658, l='ServerLevel[world]', x=-552.26, y=-20.00, z=1359.26] died: Toxic Slime was killed
+[17:14:23] [Server thread/INFO]: Named entity Slime['Toxic Slime'/34698, l='ServerLevel[world]', x=-575.26, y=-20.00, z=1350.58] died: Toxic Slime was killed
+[17:14:39] [Server thread/INFO]: Named entity Slime['Toxic Slime'/34788, l='ServerLevel[world]', x=-475.79, y=-20.00, z=1349.22] died: Toxic Slime was killed
+[17:14:55] [Server thread/INFO]: Named entity Slime['Toxic Slime'/34913, l='ServerLevel[world]', x=-524.20, y=-20.00, z=1304.60] died: Toxic Slime was killed
+[17:15:00] [Server thread/INFO]: Kadu_xp2 has made the advancement [A Seedy Place]
+[17:16:07] [Server thread/INFO]: Named entity Slime['Toxic Slime'/35601, l='ServerLevel[world]', x=-563.46, y=-20.00, z=1338.68] died: Toxic Slime was killed
+[17:16:35] [Server thread/INFO]: Named entity Slime['Toxic Slime'/35712, l='ServerLevel[world]', x=-534.74, y=-20.00, z=1341.74] died: Toxic Slime was killed
+[17:16:37] [Async-Tick-Pool-Thread-1/INFO]: Named entity WitherSkeleton['Headless Warrior'/36521, l='ServerLevel[world]', x=-635.35, y=31.20, z=1331.35] died: Headless Warrior was slain by Piglin Brute
+[17:16:43] [Server thread/INFO]: Named entity Slime['Toxic Slime'/35785, l='ServerLevel[world]', x=-555.42, y=-20.00, z=1351.74] died: Toxic Slime was killed
+[17:16:49] [Server thread/INFO]: Named entity Slime['Toxic Slime'/35842, l='ServerLevel[world]', x=-520.74, y=-20.00, z=1368.74] died: Toxic Slime was killed
+[17:17:05] [Async-Tick-Pool-Thread-1/INFO]: Named entity WitherSkeleton['Headless Warrior'/36786, l='ServerLevel[world]', x=-658.65, y=64.30, z=1331.64] died: Headless Warrior was slain by Piglin Brute
+[17:17:08] [Server thread/INFO]: Named entity Slime['Toxic Slime'/35969, l='ServerLevel[world]', x=-555.26, y=-20.00, z=1369.26] died: Toxic Slime was killed
+[17:17:15] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36027, l='ServerLevel[world]', x=-555.26, y=-20.00, z=1234.26] died: Toxic Slime was killed
+[17:17:19] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36057, l='ServerLevel[world]', x=-552.31, y=-20.00, z=1345.84] died: Toxic Slime was killed
+[17:17:28] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36085, l='ServerLevel[world]', x=-554.32, y=-20.00, z=1362.99] died: Toxic Slime was killed
+[17:18:51] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36673, l='ServerLevel[world]', x=-531.33, y=-20.00, z=1377.14] died: Toxic Slime was killed
+[17:18:54] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36680, l='ServerLevel[world]', x=-592.90, y=-20.00, z=1320.74] died: Toxic Slime was killed
+[17:19:00] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36696, l='ServerLevel[world]', x=-553.26, y=-20.00, z=1353.74] died: Toxic Slime was killed
+[17:19:06] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36722, l='ServerLevel[world]', x=-533.59, y=-20.00, z=1338.26] died: Toxic Slime was killed
+[17:19:10] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36735, l='ServerLevel[world]', x=-544.74, y=-20.00, z=1355.74] died: Toxic Slime was killed
+[17:19:33] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36807, l='ServerLevel[world]', x=-539.26, y=-20.00, z=1348.74] died: Toxic Slime was killed
+[17:19:33] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36808, l='ServerLevel[world]', x=-549.61, y=-20.00, z=1373.20] died: Toxic Slime was killed
+[17:19:39] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36840, l='ServerLevel[world]', x=-550.26, y=-20.00, z=1315.26] died: Toxic Slime was killed
+[17:19:39] [Server thread/INFO]: Named entity Slime['Toxic Slime'/36841, l='ServerLevel[world]', x=-627.74, y=-20.00, z=1325.22] died: Toxic Slime was killed
+[17:20:26] [Server thread/INFO]: Named entity Slime['Toxic Slime'/37008, l='ServerLevel[world]', x=-546.74, y=-20.00, z=1352.74] died: Toxic Slime was killed
+[17:20:57] [Server thread/INFO]: Named entity Slime['Toxic Slime'/37189, l='ServerLevel[world]', x=-542.94, y=-20.00, z=1353.23] died: Toxic Slime was killed
+[17:21:12] [Async-Tick-Pool-Thread-3/INFO]: Named entity Slime['Toxic Slime'/37779, l='ServerLevel[world]', x=-509.74, y=31.79, z=1345.74] died: Toxic Slime suffocated in a wall
+[17:21:33] [Async-Tick-Pool-Thread-0/INFO]: Named entity Slime['Toxic Slime'/37814, l='ServerLevel[world]', x=-445.74, y=30.91, z=1393.74] died: Toxic Slime suffocated in a wall
+[17:22:01] [Server thread/INFO]: Named entity Slime['Toxic Slime'/37635, l='ServerLevel[world]', x=-564.77, y=-20.00, z=1342.74] died: Toxic Slime was killed
+[17:22:34] [Server thread/INFO]: Named entity Slime['Toxic Slime'/37745, l='ServerLevel[world]', x=-604.20, y=-20.00, z=1333.48] died: Toxic Slime was killed
+[17:22:38] [Server thread/INFO]: Named entity Slime['Toxic Slime'/37762, l='ServerLevel[world]', x=-561.27, y=-20.00, z=1395.25] died: Toxic Slime was killed
+[17:23:02] [Async-Tick-Pool-Thread-0/INFO]: Named entity WitherSkeleton['Headless Warrior'/38450, l='ServerLevel[world]', x=-657.22, y=64.00, z=1331.46] died: Headless Warrior was slain by Piglin Brute
+[17:23:07] [Server thread/INFO]: Named entity Slime['Toxic Slime'/37889, l='ServerLevel[world]', x=-570.53, y=-20.00, z=1366.49] died: Toxic Slime was killed
+[17:23:07] [Server thread/INFO]: Named entity Slime['Toxic Slime'/37890, l='ServerLevel[world]', x=-596.26, y=-20.00, z=1347.90] died: Toxic Slime was killed
+[17:23:53] [Server thread/INFO]: Named entity Slime['Toxic Slime'/38080, l='ServerLevel[world]', x=-607.74, y=-20.00, z=1367.26] died: Toxic Slime was killed
+[17:24:09] [Server thread/INFO]: Named entity Slime['Toxic Slime'/38159, l='ServerLevel[world]', x=-444.74, y=-20.00, z=1362.19] died: Toxic Slime was killed
+[17:24:12] [Server thread/INFO]: Named entity Slime['Toxic Slime'/38183, l='ServerLevel[world]', x=-562.98, y=-20.00, z=1265.26] died: Toxic Slime was killed
+[17:24:16] [Server thread/INFO]: Named entity Vex['Restless Spirit'/38199, l='ServerLevel[world]', x=-605.52, y=-20.00, z=1351.07] died: Restless Spirit was killed
+[17:24:26] [Server thread/INFO]: Named entity Slime['Toxic Slime'/38265, l='ServerLevel[world]', x=-561.73, y=-20.00, z=1372.13] died: Toxic Slime was killed
+[17:24:37] [Server thread/INFO]: Named entity Vex['Restless Spirit'/38308, l='ServerLevel[world]', x=-566.22, y=-20.00, z=1376.06] died: Restless Spirit was killed
+[17:24:40] [Server thread/INFO]: Named entity Slime['Toxic Slime'/38323, l='ServerLevel[world]', x=-599.74, y=-20.00, z=1382.74] died: Toxic Slime was killed
+[17:25:39] [Async-Tick-Pool-Thread-3/INFO]: Named entity WitherSkeleton['Headless Warrior'/39600, l='ServerLevel[world]', x=-656.63, y=64.42, z=1332.41] died: Headless Warrior was slain by Piglin Brute
+[17:25:43] [Server thread/INFO]: Named entity Slime['Toxic Slime'/38653, l='ServerLevel[world]', x=-547.26, y=-20.00, z=1361.26] died: Toxic Slime was killed
+[17:25:53] [Server thread/INFO]: Named entity WitherSkeleton['Headless Warrior'/39644, l='ServerLevel[world]', x=-666.94, y=53.00, z=1336.63] died: Headless Warrior was shot by Piglin
+[17:25:57] [Server thread/INFO]: Named entity Slime['Toxic Slime'/38812, l='ServerLevel[world]', x=-563.26, y=33.00, z=1357.74] died: Toxic Slime was shot by jpbortolio
+[17:26:09] [Server thread/INFO]: Named entity Slime['Toxic Slime'/38810, l='ServerLevel[world]', x=-581.37, y=-20.00, z=1394.81] died: Toxic Slime was killed
+[17:26:59] [Server thread/INFO]: Named entity Slime['Toxic Slime'/39192, l='ServerLevel[world]', x=-571.37, y=-20.00, z=1337.26] died: Toxic Slime was killed
+[17:27:03] [Server thread/INFO]: Named entity Slime['Toxic Slime'/39220, l='ServerLevel[world]', x=-550.60, y=-20.00, z=1348.83] died: Toxic Slime was killed
+[17:28:01] [Server thread/INFO]: Named entity Slime['Toxic Slime'/39612, l='ServerLevel[world]', x=-570.00, y=-20.00, z=1324.70] died: Toxic Slime was killed
+[17:28:14] [Server thread/INFO]: Named entity Slime['Toxic Slime'/39713, l='ServerLevel[world]', x=-560.23, y=-20.00, z=1384.05] died: Toxic Slime was killed
+[17:28:15] [Server thread/INFO]: Named entity Slime['Toxic Slime'/40288, l='ServerLevel[world]', x=-566.24, y=34.52, z=1355.85] died: Toxic Slime was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:28:22] [Server thread/INFO]: Named entity Slime['Toxic Slime'/39751, l='ServerLevel[world]', x=-520.84, y=-20.00, z=1339.26] died: Toxic Slime was killed
+[17:28:23] [Server thread/INFO]: Named entity Slime['Toxic Slime'/39763, l='ServerLevel[world]', x=-564.74, y=-20.00, z=1354.74] died: Toxic Slime was killed
+[17:28:29] [Server thread/INFO]: Named entity Slime['Toxic Slime'/39794, l='ServerLevel[world]', x=-565.26, y=-20.00, z=1353.26] died: Toxic Slime was killed
+[17:29:08] [Server thread/INFO]: Named entity WitherSkeleton['Headless Warrior'/40670, l='ServerLevel[world]', x=-627.28, y=33.00, z=1341.26] died: Headless Warrior was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:29:55] [Server thread/INFO]: Named entity Slime['Toxic Slime'/40291, l='ServerLevel[world]', x=-566.46, y=-20.00, z=1353.56] died: Toxic Slime was killed
+[17:31:10] [Server thread/INFO]: Named entity Slime['Toxic Slime'/40931, l='ServerLevel[world]', x=-576.72, y=-20.00, z=1395.74] died: Toxic Slime was killed
+[17:31:36] [Server thread/INFO]: Named entity Slime['Toxic Slime'/41102, l='ServerLevel[world]', x=-621.26, y=-20.00, z=1353.11] died: Toxic Slime was killed
+[17:32:16] [Server thread/INFO]: Named entity Vex['Restless Spirit'/41364, l='ServerLevel[world]', x=-616.61, y=-20.00, z=1286.76] died: Restless Spirit was killed
+[17:32:28] [Server thread/INFO]: Kadu_xp2 has made the advancement [Diamonds!]
+[17:32:57] [Server thread/INFO]: Named entity Vex['Restless Spirit'/41701, l='ServerLevel[world]', x=-635.36, y=-20.00, z=1403.66] died: Restless Spirit was killed
+[17:33:36] [Server thread/INFO]: jpbortolio has made the advancement [The Dust Settles]
+[17:42:12] [c2me-worker-2/ERROR]: Block-attached entity at invalid position: BlockPos{x=-44, y=-51, z=112}
+[17:42:12] [c2me-worker-2/ERROR]: Block-attached entity at invalid position: BlockPos{x=-44, y=-51, z=121}
+[17:42:12] [c2me-worker-2/ERROR]: Block-attached entity at invalid position: BlockPos{x=-40, y=-51, z=112}
+[17:42:12] [c2me-worker-2/ERROR]: Block-attached entity at invalid position: BlockPos{x=-40, y=-51, z=121}
+[17:42:15] [c2me-worker-1/ERROR]: Block-attached entity at invalid position: BlockPos{x=-197, y=-53, z=89}
+[17:42:15] [c2me-worker-1/ERROR]: Block-attached entity at invalid position: BlockPos{x=-187, y=-54, z=56}
+[17:42:15] [c2me-worker-2/ERROR]: Block-attached entity at invalid position: BlockPos{x=-195, y=-53, z=95}
+[17:42:15] [c2me-worker-2/ERROR]: Block-attached entity at invalid position: BlockPos{x=-48, y=-51, z=112}
+[17:42:15] [c2me-worker-2/ERROR]: Block-attached entity at invalid position: BlockPos{x=-48, y=-51, z=121}
+[17:42:18] [c2me-worker-0/ERROR]: Block-attached entity at invalid position: BlockPos{x=-68, y=-51, z=53}
+[17:42:18] [c2me-worker-1/ERROR]: Block-attached entity at invalid position: BlockPos{x=-68, y=-51, z=70}
+[17:42:20] [c2me-worker-0/ERROR]: Block-attached entity at invalid position: BlockPos{x=-229, y=-45, z=70}
+[17:42:20] [c2me-worker-0/ERROR]: Block-attached entity at invalid position: BlockPos{x=-227, y=-45, z=71}
+[17:42:20] [c2me-worker-0/ERROR]: Block-attached entity at invalid position: BlockPos{x=-228, y=-45, z=72}
+[17:42:20] [c2me-worker-0/ERROR]: Block-attached entity at invalid position: BlockPos{x=-228, y=-45, z=69}
+[17:44:13] [Server thread/INFO]: jpbortolio has made the advancement [The Floor is Tears]
+[17:44:16] [Server thread/INFO]: jpbortolio has reached the goal [Ghast Buster]
+[17:44:35] [Async-Tick-Pool-Thread-1/INFO]: Named entity Pillager['Sanctum Cultist'/46304, l='ServerLevel[world]', x=-1224.30, y=30.94, z=1891.93] died: Sanctum Cultist tried to swim in lava
+[17:44:35] [Async-Tick-Pool-Thread-1/INFO]: Named entity Pillager['Sanctum Cultist'/46202, l='ServerLevel[world]', x=-1222.30, y=30.70, z=1881.30] died: Sanctum Cultist tried to swim in lava
+[17:44:56] [Server thread/INFO]: jpbortolio has reached the goal [An Illager Refuge?]
+[17:45:17] [Server thread/WARN]: Kadu_xp2 moved too quickly! -2.918320017021472,0.017359307792929712,9.650866775848954
+[17:45:19] [Server thread/INFO]: Named entity Illusioner['Sanctum Illusionist'/46225, l='ServerLevel[world]', x=-1189.70, y=42.00, z=1883.48] died: Sanctum Illusionist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:45:21] [Async-Tick-Pool-Thread-3/INFO]: Named entity Pillager['Sanctum Cultist'/46135, l='ServerLevel[world]', x=-1209.38, y=36.06, z=1849.63] died: Sanctum Cultist burned to death
+[17:46:18] [Async-Tick-Pool-Thread-1/INFO]: Named entity Pillager['Sanctum Cultist'/46005, l='ServerLevel[world]', x=-1213.21, y=56.00, z=1839.15] died: Sanctum Cultist burned to death
+[17:46:21] [Async-Tick-Pool-Thread-2/INFO]: jpbortolio was slain by Sanctum Protector
+[17:46:24] [Server thread/INFO]: <jpbortolio> não
+[17:46:27] [Server thread/INFO]: <jpbortolio> merda
+[17:46:36] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/46006, l='ServerLevel[world]', x=-1202.39, y=42.00, z=1829.43] died: Sanctum Protector was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:46:37] [Server thread/INFO]: <Kadu_xp2> oq q e esse protector ai?
+[17:46:49] [Server thread/INFO]: <jpbortolio> bagulho pillager no nether
+[17:47:09] [Server thread/INFO]: jpbortolio walked into fire while fighting Sanctum Protector
+[17:47:15] [Async-Tick-Pool-Thread-1/INFO]: Named entity Pillager['Sanctum Cultist'/46205, l='ServerLevel[world]', x=-1207.30, y=43.00, z=1834.19] died: Sanctum Cultist burned to death
+[17:47:16] [Server thread/INFO]: jpbortolio has made the advancement [Voluntary Exile]
+[17:47:16] [Server thread/INFO]: Named entity Pillager['Sanctum Apostle'/46199, l='ServerLevel[world]', x=-1208.77, y=43.00, z=1833.37] died: Sanctum Apostle was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:47:17] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/46061, l='ServerLevel[world]', x=-1209.28, y=43.00, z=1834.05] died: Sanctum Protector was shot by Sanctum Cultist
+[17:47:19] [Async-Tick-Pool-Thread-3/INFO]: Named entity Pillager['Sanctum Cultist'/48240, l='ServerLevel[world]', x=-1208.30, y=42.00, z=1833.61] died: Sanctum Cultist walked into fire while fighting jpbortolio
+[17:47:23] [Server thread/INFO]: jpbortolio walked into fire while fighting Sanctum Cultist
+[17:47:25] [Async-Tick-Pool-Thread-3/INFO]: Named entity Pillager['Sanctum Cultist'/46136, l='ServerLevel[world]', x=-1207.82, y=43.00, z=1831.89] died: Sanctum Cultist was burned to a crisp while fighting Sanctum Cultist
+[17:47:48] [Server thread/INFO]: Kadu_xp2 has made the advancement [Who is Cutting Onions?]
+[17:47:51] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/48374, l='ServerLevel[world]', x=-1207.25, y=43.00, z=1836.20] died: Sanctum Cultist was shot by Sanctum Cultist
+[17:48:44] [Async-Tick-Pool-Thread-2/INFO]: Named entity Pillager['Sanctum Cultist'/46062, l='ServerLevel[world]', x=-1202.50, y=57.00, z=1834.79] died: Sanctum Cultist went up in flames
+[17:49:31] [Async-Tick-Pool-Thread-2/INFO]: Named entity Vindicator['Sanctum Inquisitor'/49683, l='ServerLevel[world]', x=-1204.70, y=37.00, z=1872.49] died: Sanctum Inquisitor burned to death
+[17:49:35] [Server thread/INFO]: Named entity Pillager['Sanctum Apostle'/46313, l='ServerLevel[world]', x=-1210.96, y=43.00, z=1831.96] died: Sanctum Apostle was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:49:42] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/46306, l='ServerLevel[world]', x=-1217.70, y=43.00, z=1843.30] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:49:47] [Async-Tick-Pool-Thread-2/INFO]: Named entity Pillager['Sanctum Cultist'/49678, l='ServerLevel[world]', x=-1213.56, y=43.00, z=1838.33] died: Sanctum Cultist was burned to a crisp while fighting jpbortolio
+[17:49:48] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/46000, l='ServerLevel[world]', x=-1215.30, y=43.00, z=1835.30] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:49:50] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/49696, l='ServerLevel[world]', x=-1216.61, y=43.79, z=1837.63] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:49:51] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/48375, l='ServerLevel[world]', x=-1214.16, y=43.00, z=1838.73] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:49:57] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/49675, l='ServerLevel[world]', x=-1218.70, y=43.00, z=1845.70] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:50:02] [Server thread/INFO]: jpbortolio was shot by Sanctum Cultist
+[17:50:06] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/46198, l='ServerLevel[world]', x=-1219.14, y=43.50, z=1845.40] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:50:10] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/49693, l='ServerLevel[world]', x=-1215.06, y=43.00, z=1843.82] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:50:17] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/48997, l='ServerLevel[world]', x=-1215.30, y=43.00, z=1835.30] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:50:21] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/49677, l='ServerLevel[world]', x=-1212.30, y=43.00, z=1840.44] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:50:22] [Async-Tick-Pool-Thread-2/INFO]: Named entity Pillager['Sanctum Cultist'/46066, l='ServerLevel[world]', x=-1207.16, y=43.00, z=1843.69] died: Sanctum Cultist was burned to a crisp while fighting jpbortolio
+[17:50:37] [Server thread/INFO]: Named entity Pillager['Sanctum Apostle'/49721, l='ServerLevel[world]', x=-1221.24, y=42.50, z=1836.59] died: Sanctum Apostle was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:50:59] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/50918, l='ServerLevel[world]', x=-1211.54, y=43.00, z=1846.39] died: Sanctum Cultist was shot by jpbortolio
+[17:50:59] [Server thread/INFO]: jpbortolio has made the advancement [Who's the Pillager Now?]
+[17:51:07] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/50903, l='ServerLevel[world]', x=-1211.83, y=43.00, z=1844.61] died: Sanctum Cultist was shot by Sanctum Cultist
+[17:51:12] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/50912, l='ServerLevel[world]', x=-1213.06, y=43.00, z=1839.79] died: Sanctum Cultist was shot by Sanctum Cultist
+[17:51:14] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/50943, l='ServerLevel[world]', x=-1214.33, y=43.64, z=1839.16] died: Sanctum Cultist was shot by jpbortolio
+[17:51:17] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/50967, l='ServerLevel[world]', x=-1214.08, y=43.00, z=1838.51] died: Sanctum Cultist was shot by Sanctum Cultist
+[17:51:17] [Server thread/INFO]: jpbortolio was shot by Sanctum Cultist
+[17:51:25] [Async-Tick-Pool-Thread-0/INFO]: Named entity Pillager['Sanctum Cultist'/50969, l='ServerLevel[world]', x=-1213.76, y=43.00, z=1842.70] died: Sanctum Cultist was burned to a crisp while fighting jpbortolio
+[17:51:28] [Async-Tick-Pool-Thread-0/INFO]: Named entity Pillager['Sanctum Cultist'/50968, l='ServerLevel[world]', x=-1214.10, y=43.00, z=1841.77] died: Sanctum Cultist was burned to a crisp while fighting jpbortolio
+[17:51:29] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/50915, l='ServerLevel[world]', x=-1213.15, y=43.00, z=1842.29] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:51:29] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/50904, l='ServerLevel[world]', x=-1212.52, y=43.00, z=1841.67] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:51:30] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/49812, l='ServerLevel[world]', x=-1211.94, y=43.00, z=1840.51] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:51:32] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/51018, l='ServerLevel[world]', x=-1209.11, y=43.00, z=1843.89] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:51:45] [Server thread/INFO]: jpbortolio was shot by Sanctum Illusionist
+[17:51:59] [Server thread/INFO]: Named entity Illusioner['Sanctum Illusionist'/46070, l='ServerLevel[world]', x=-1216.30, y=43.00, z=1834.30] died: Sanctum Illusionist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:52:14] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/46004, l='ServerLevel[world]', x=-1221.62, y=40.00, z=1829.70] died: Sanctum Protector was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:52:21] [Async-Tick-Pool-Thread-3/INFO]: Named entity Vindicator['Sanctum Protector'/46001, l='ServerLevel[world]', x=-1220.13, y=40.00, z=1828.50] died: Sanctum Protector was burned to a crisp while fighting jpbortolio
+[17:52:41] [Async-Tick-Pool-Thread-3/INFO]: Named entity Vindicator['Sanctum Inquisitor'/51730, l='ServerLevel[world]', x=-1202.78, y=37.00, z=1879.44] died: Sanctum Inquisitor went up in flames
+[17:53:00] [Server thread/INFO]: Named entity Evoker['Sanctum Ritualist'/51732, l='ServerLevel[world]', x=-1210.37, y=43.06, z=1871.37] died: Sanctum Ritualist was shot by jpbortolio
+[17:53:27] [Async-Tick-Pool-Thread-3/INFO]: Named entity Vindicator['Sanctum Protector'/49720, l='ServerLevel[world]', x=-1210.50, y=43.06, z=1876.89] died: Sanctum Protector was burned to a crisp while fighting jpbortolio
+[17:53:47] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52547, l='ServerLevel[world]', x=-1203.23, y=44.00, z=1901.17] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:53:52] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/52475, l='ServerLevel[world]', x=-1197.56, y=43.06, z=1896.55] died: Sanctum Protector was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:53:56] [Async-Tick-Pool-Thread-0/INFO]: jpbortolio was slain by Sanctum Protector
+[17:54:02] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/52546, l='ServerLevel[world]', x=-1194.30, y=43.00, z=1896.10] died: Sanctum Protector was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:54:05] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52567, l='ServerLevel[world]', x=-1200.70, y=43.06, z=1900.70] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:54:12] [Server thread/WARN]: Kadu_xp2 moved too quickly! 9.52322829867984,-0.41999998688697815,3.3877435918159335
+[17:54:18] [Server thread/INFO]: Named entity Illusioner['Sanctum Illusionist'/52558, l='ServerLevel[world]', x=-1221.58, y=43.00, z=1894.75] died: Sanctum Illusionist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:54:30] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/52503, l='ServerLevel[world]', x=-1220.40, y=43.06, z=1897.13] died: Sanctum Protector was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:54:39] [Server thread/WARN]: Kadu_xp2 moved too quickly! 2.9031065608162407,-0.5061351021062421,-9.795011223783604
+[17:54:41] [Async-Tick-Pool-Thread-0/INFO]: jpbortolio was slain by Sanctum Protector
+[17:54:44] [Async-Tick-Pool-Thread-1/INFO]: Named entity Vindicator['Sanctum Protector'/52528, l='ServerLevel[world]', x=-1213.81, y=45.00, z=1910.70] died: Sanctum Protector burned to death
+[17:54:52] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/52514, l='ServerLevel[world]', x=-1195.09, y=45.00, z=1910.57] died: Sanctum Protector was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:55:10] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/52573, l='ServerLevel[world]', x=-1206.52, y=49.00, z=1919.99] died: Sanctum Protector was shot by jpbortolio
+[17:55:12] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/52574, l='ServerLevel[world]', x=-1206.48, y=49.00, z=1919.59] died: Sanctum Protector was shot by jpbortolio
+[17:55:33] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52561, l='ServerLevel[world]', x=-1198.58, y=49.00, z=1921.14] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:55:38] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52571, l='ServerLevel[world]', x=-1198.57, y=49.00, z=1920.30] died: Sanctum Cultist was shot by jpbortolio
+[17:55:38] [Server thread/INFO]: Named entity Pillager['Sanctum Apostle'/52548, l='ServerLevel[world]', x=-1200.40, y=49.00, z=1920.70] died: Sanctum Apostle was shot by jpbortolio
+[17:55:42] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52572, l='ServerLevel[world]', x=-1200.75, y=49.00, z=1920.30] died: Sanctum Cultist was shot by Sanctum Cultist
+[17:55:46] [Server thread/INFO]: Named entity Pillager['Sanctum Apostle'/52560, l='ServerLevel[world]', x=-1200.11, y=49.00, z=1920.34] died: Sanctum Apostle was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:55:47] [Server thread/INFO]: Named entity Pillager['Sanctum Apostle'/52570, l='ServerLevel[world]', x=-1200.80, y=49.00, z=1920.30] died: Sanctum Apostle was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:55:51] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52586, l='ServerLevel[world]', x=-1209.86, y=49.00, z=1921.70] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:56:50] [Server thread/INFO]: Named entity Evoker['Sanctum Ritualist'/52577, l='ServerLevel[world]', x=-1200.70, y=67.00, z=1915.70] died: Sanctum Ritualist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:56:55] [Server thread/INFO]: jpbortolio was shot by Sanctum Apostle
+[17:57:06] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52576, l='ServerLevel[world]', x=-1189.30, y=67.00, z=1910.30] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:57:09] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52584, l='ServerLevel[world]', x=-1196.54, y=67.00, z=1913.90] died: Sanctum Cultist was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:57:14] [Server thread/INFO]: Named entity Pillager['Sanctum Apostle'/52575, l='ServerLevel[world]', x=-1193.30, y=67.00, z=1922.70] died: Sanctum Apostle was slain by jpbortolio using [§4§kPIGLIN SLAYER]
+[17:57:20] [Async-Tick-Pool-Thread-3/INFO]: jpbortolio was slain by Vex
+[17:58:14] [Async-Tick-Pool-Thread-2/INFO]: jpbortolio was slain by Vex
+[17:59:03] [Async-Tick-Pool-Thread-1/INFO]: jpbortolio was slain by Vex
+[18:01:18] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52562, l='ServerLevel[world]', x=-1216.38, y=67.00, z=1910.95] died: Sanctum Cultist was shot by jpbortolio
+[18:01:21] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52565, l='ServerLevel[world]', x=-1216.74, y=67.00, z=1911.24] died: Sanctum Cultist was shot by jpbortolio
+[18:01:27] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52563, l='ServerLevel[world]', x=-1216.43, y=67.00, z=1911.36] died: Sanctum Cultist was shot by jpbortolio
+[18:01:33] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/52564, l='ServerLevel[world]', x=-1225.01, y=67.00, z=1911.46] died: Sanctum Cultist was slain by jpbortolio
+[18:02:01] [Async-Tick-Pool-Thread-2/INFO]: jpbortolio was slain by Sanctum Protector
+[18:03:20] [Async-Tick-Pool-Thread-3/INFO]: jpbortolio was slain by Sanctum Protector
+[18:03:42] [Server thread/INFO]: Kadu_xp2 has made the advancement [We Need to Go Deeper]
+[18:03:42] [Server thread/INFO]: Kadu_xp2 has made the advancement [Incendium]
+[18:03:58] [spark-async-sampler-worker-3-thread-1/WARN]: Timed out waiting for world statistics
+[18:03:59] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 17154ms or 343 ticks behind
+[18:04:07] [Server thread/INFO]: <Kadu_xp2> ue
+[18:04:17] [Server thread/INFO]: <Kadu_xp2> pq nasci em cima da bedrock
+[18:04:19] [Async-Tick-Pool-Thread-3/INFO]: Named entity Vindicator['Sanctum Protector'/52549, l='ServerLevel[world]', x=-1216.13, y=68.45, z=1921.33] died: Sanctum Protector tried to swim in lava
+[18:04:24] [Server thread/INFO]: <jpbortolio> sei la
+[18:04:30] [Server thread/INFO]: <Kadu_xp2> paia
+[18:04:34] [Server thread/INFO]: <Kadu_xp2> faço oq agr
+[18:04:49] [Server thread/INFO]: <jpbortolio> outro portal so que mais baixo
+[18:06:14] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/59262, l='ServerLevel[world]', x=-1202.30, y=57.00, z=1846.50] died: Sanctum Cultist was shot by jpbortolio
+[18:06:21] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/59302, l='ServerLevel[world]', x=-1198.78, y=55.00, z=1842.63] died: Sanctum Protector was shot by jpbortolio
+[18:06:38] [Async-Tick-Pool-Thread-1/INFO]: jpbortolio was slain by Sanctum Protector
+[18:06:41] [Server thread/INFO]: <jpbortolio> outro portal so que mais baixo
+[18:06:44] [Server thread/INFO]: <jpbortolio> porra
+[18:06:50] [Server thread/INFO]: <jpbortolio> mandei a mensagem errada
+[18:06:53] [Server thread/INFO]: <Kadu_xp2> kkkkkkkkkkkkkkk
+[18:07:00] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/59265, l='ServerLevel[world]', x=-1199.95, y=66.50, z=1844.74] died: Sanctum Protector was slain by jpbortolio
+[18:07:34] [Async-Tick-Pool-Thread-2/INFO]: Named entity Pillager['Sanctum Cultist'/59264, l='ServerLevel[world]', x=-1190.52, y=74.21, z=1841.52] died: Sanctum Cultist tried to swim in lava
+[18:07:48] [Async-Tick-Pool-Thread-0/INFO]: Named entity Pillager['Sanctum Cultist'/59263, l='ServerLevel[world]', x=-1193.07, y=74.46, z=1845.70] died: Sanctum Cultist tried to swim in lava to escape jpbortolio
+[18:07:48] [Async-Tick-Pool-Thread-2/INFO]: Named entity Pillager['Sanctum Cultist'/59301, l='ServerLevel[world]', x=-1192.75, y=74.00, z=1839.04] died: Sanctum Cultist burned to death
+[18:08:45] [Async-Tick-Pool-Thread-2/INFO]: jpbortolio was slain by Vex
+[18:09:04] [Async-Tick-Pool-Thread-2/INFO]: jpbortolio was slain by Vex
+[18:09:39] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/59260, l='ServerLevel[world]', x=-1202.51, y=73.00, z=1840.50] died: Sanctum Protector was slain by jpbortolio
+[18:10:15] [Server thread/INFO]: <Kadu_xp2> cirei o portal
+[18:10:21] [Server thread/INFO]: <Kadu_xp2> e continuo indo pra bedrock
+[18:10:33] [Server thread/INFO]: <jpbortolio> tu fez longe do outro?
+[18:10:43] [Server thread/INFO]: <Kadu_xp2> mais ou menos
+[18:13:06] [Server thread/INFO]: jpbortolio burned to death
+[18:15:20] [Async-Tick-Pool-Thread-1/INFO]: Named entity Vindicator['Sanctum Protector'/59267, l='ServerLevel[world]', x=-1214.42, y=74.17, z=1843.43] died: Sanctum Protector tried to swim in lava
+[18:16:02] [Async-Tick-Pool-Thread-0/INFO]: jpbortolio was slain by Vex
+[18:17:29] [Server thread/INFO]: jpbortolio burned to death
+[18:17:55] [Server thread/WARN]: Kadu_xp2 moved too quickly! -3.9210239213999785,0.7420008964847113,9.220952917605928
+[18:18:16] [Async-Tick-Pool-Thread-0/INFO]: Named entity Pillager['Sanctum Cultist'/59304, l='ServerLevel[world]', x=-1213.82, y=74.03, z=1840.47] died: Sanctum Cultist tried to swim in lava
+[18:18:18] [Async-Tick-Pool-Thread-0/INFO]: Named entity Pillager['Sanctum Cultist'/59261, l='ServerLevel[world]', x=-1213.20, y=74.00, z=1840.30] died: Sanctum Cultist tried to swim in lava to escape jpbortolio
+[18:18:20] [Async-Tick-Pool-Thread-0/INFO]: Named entity Pillager['Sanctum Cultist'/59303, l='ServerLevel[world]', x=-1212.55, y=73.00, z=1840.54] died: Sanctum Cultist burned to death
+[18:19:03] [Server thread/WARN]: Kadu_xp2 moved too quickly! -1.5528771799477,0.2538907259487644,10.389508343723719
+[18:19:22] [Async-Tick-Pool-Thread-1/INFO]: Kadu_xp2 was blown up by Creeper
+[18:19:30] [Server thread/INFO]: jpbortolio was fireballed by Ghast
+[18:21:10] [Server thread/INFO]: jpbortolio tried to swim in lava
+[18:23:11] [Server thread/INFO]: jpbortolio tried to swim in lava
+[18:23:18] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-20, y=64, z=-49}
+[18:23:35] [Server thread/INFO]: jpbortolio burned to death
+[18:25:32] [Server thread/INFO]: jpbortolio lost connection: Timed out
+[18:25:32] [Server thread/INFO]: jpbortolio left the game
+[18:25:46] [Server thread/INFO]: jpbortolio[/127.255.50.89:37351] logged in with entity id 73101 at (56.80545419660155, 64.0, -159.131229547962)
+[18:25:46] [Server thread/INFO]: jpbortolio joined the game
+[18:26:46] [Server thread/INFO]: jpbortolio lost connection: Timed out
+[18:26:46] [Server thread/INFO]: jpbortolio left the game
+[18:27:11] [Server thread/INFO]: jpbortolio[/127.255.50.89:36337] logged in with entity id 73741 at (62.58776447865672, 68.0, -143.51861620683462)
+[18:27:11] [Server thread/INFO]: jpbortolio joined the game
+[18:29:31] [Server thread/INFO]: jpbortolio tried to swim in lava
+[18:29:47] [Server thread/INFO]: jpbortolio tried to swim in lava
+[18:30:17] [Server thread/INFO]: jpbortolio tried to swim in lava
+[18:30:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-51}
+[18:30:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-51}
+[18:30:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-51}
+[18:30:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-51}
+[18:30:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-51}
+[18:30:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-51}
+[18:30:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-51}
+[18:30:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-51}
+[18:30:23] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-51}
+[18:30:24] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-51}
+[18:30:24] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-51}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-52}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-47}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-47}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-47}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-47}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-52}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-49}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-49}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-49}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-49}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-49}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-52}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-48}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-48}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-48}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-48}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-48}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-48}
+[18:30:25] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-41, y=63, z=-48}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-43, y=63, z=-48}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-43, y=63, z=-48}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-51}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-51}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-44, y=63, z=-52}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-40, y=63, z=-51}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-43, y=63, z=-48}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-43, y=63, z=-48}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-43, y=63, z=-49}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-42, y=63, z=-50}
+[18:30:26] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-42, y=63, z=-50}
+[18:30:27] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-38, y=63, z=-50}
+[18:30:27] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=0, y=0, z=0} BlockPos{x=-38, y=63, z=-50}
+[18:30:48] [Server thread/INFO]: jpbortolio tried to swim in lava
+[18:32:03] [Server thread/INFO]: jpbortolio tried to swim in lava
+[18:32:34] [Server thread/INFO]: jpbortolio tried to swim in lava
+[18:33:06] [Server thread/INFO]: jpbortolio tried to swim in lava
+[18:33:38] [Server thread/INFO]: jpbortolio tried to swim in lava
+[18:34:29] [Server thread/INFO]: jpbortolio has reached the goal [Postmortal]
+[18:35:37] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/77311, l='ServerLevel[world]', x=-1211.30, y=34.00, z=1849.70] died: Sanctum Cultist was slain by jpbortolio using [Daybreaker]
+[18:35:39] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/77313, l='ServerLevel[world]', x=-1211.70, y=34.00, z=1849.70] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:35:44] [Server thread/INFO]: Named entity Vindicator['Sanctum Protector'/77314, l='ServerLevel[world]', x=-1211.30, y=34.00, z=1849.70] died: Sanctum Protector was slain by jpbortolio using [Daybreaker]
+[18:35:45] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/77310, l='ServerLevel[world]', x=-1211.30, y=34.00, z=1849.70] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:35:46] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/77312, l='ServerLevel[world]', x=-1211.70, y=34.00, z=1849.70] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:35:48] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/77315, l='ServerLevel[world]', x=-1211.49, y=34.00, z=1849.41] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:37:06] [Server thread/INFO]: Named entity Ravager['Sanctum Ravager'/79132, l='ServerLevel[world]', x=-1185.73, y=36.57, z=1849.02] died: Sanctum Ravager was slain by jpbortolio using [Daybreaker]
+[18:37:18] [Async-Tick-Pool-Thread-3/INFO]: Named entity Ravager['Sanctum Ravager'/79174, l='ServerLevel[world]', x=-1189.70, y=36.23, z=1849.02] died: Sanctum Ravager tried to swim in lava
+[18:37:21] [Async-Tick-Pool-Thread-0/INFO]: Named entity Ravager['Sanctum Ravager'/79177, l='ServerLevel[world]', x=-1188.27, y=36.04, z=1848.94] died: Sanctum Ravager tried to swim in lava
+[18:38:12] [Async-Tick-Pool-Thread-2/INFO]: Named entity Vindicator['Sanctum Inquisitor'/79175, l='ServerLevel[world]', x=-1188.70, y=36.62, z=1845.13] died: Sanctum Inquisitor tried to swim in lava
+[18:38:47] [Async-Tick-Pool-Thread-0/INFO]: Named entity Ravager['Sanctum Ravager'/79176, l='ServerLevel[world]', x=-1174.03, y=36.48, z=1835.98] died: Sanctum Ravager tried to swim in lava
+[18:39:10] [Server thread/INFO]: jpbortolio was shot by Sanctum Cultist
+[18:39:12] [Async-Tick-Pool-Thread-3/INFO]: Named entity Pillager['Sanctum Cultist'/79172, l='ServerLevel[world]', x=-1173.99, y=36.06, z=1854.97] died: Sanctum Cultist went up in flames
+[18:39:14] [Server thread/INFO]: Kadu_xp2 was shot by Skeleton
+[18:39:50] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/79168, l='ServerLevel[world]', x=-1172.64, y=36.06, z=1878.70] died: Sanctum Cultist was slain by jpbortolio using [Daybreaker]
+[18:39:53] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/79171, l='ServerLevel[world]', x=-1174.23, y=36.06, z=1873.49] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:40:05] [Server thread/INFO]: Named entity Pillager['Sanctum Apostle'/80564, l='ServerLevel[world]', x=-1171.48, y=36.06, z=1878.70] died: Sanctum Apostle was slain by jpbortolio using [Daybreaker]
+[18:40:09] [Server thread/INFO]: Named entity Pillager['Sanctum Apostle'/80596, l='ServerLevel[world]', x=-1174.11, y=36.06, z=1879.46] died: Sanctum Apostle was slain by jpbortolio using [Daybreaker]
+[18:40:13] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/80568, l='ServerLevel[world]', x=-1173.83, y=36.06, z=1882.87] died: Sanctum Cultist was slain by jpbortolio using [Daybreaker]
+[18:40:45] [Async-Tick-Pool-Thread-3/INFO]: jpbortolio was slain by Sanctum Inquisitor
+[18:40:55] [Async-Tick-Pool-Thread-1/INFO]: Named entity Vindicator['Sanctum Inquisitor'/80563, l='ServerLevel[world]', x=-1182.07, y=36.41, z=1896.83] died: Sanctum Inquisitor tried to swim in lava
+[18:40:56] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/80562, l='ServerLevel[world]', x=-1182.50, y=36.06, z=1890.64] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:43:02] [Async-Tick-Pool-Thread-1/INFO]: Named entity Pillager['Sanctum Cultist'/82104, l='ServerLevel[world]', x=-1224.51, y=36.05, z=1867.25] died: Sanctum Cultist tried to swim in lava to escape jpbortolio
+[18:43:08] [Server thread/INFO]: <Kadu_xp2> zzzzzz
+[18:43:12] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/82107, l='ServerLevel[world]', x=-1221.30, y=36.00, z=1869.30] died: Sanctum Cultist was slain by jpbortolio using [Daybreaker]
+[18:43:31] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/77330, l='ServerLevel[world]', x=-1210.41, y=36.00, z=1886.59] died: Sanctum Cultist was slain by jpbortolio using [Daybreaker]
+[18:43:43] [Server thread/INFO]: <Kadu_xp2> meu jg tw bugado spode
+[18:43:49] [Server thread/INFO]: Named entity Ravager['Sanctum Ravager'/77331, l='ServerLevel[world]', x=-1203.98, y=37.00, z=1887.25] died: Sanctum Ravager was slain by jpbortolio using [Daybreaker]
+[18:43:57] [Server thread/INFO]: <Kadu_xp2> eu so teleporto pra bedrock
+[18:44:01] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/77329, l='ServerLevel[world]', x=-1202.70, y=36.38, z=1876.40] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:44:20] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/80567, l='ServerLevel[world]', x=-1196.50, y=36.19, z=1888.30] died: Sanctum Cultist was slain by jpbortolio using [Daybreaker]
+[18:44:46] [Async-Tick-Pool-Thread-3/INFO]: Named entity Pillager['Sanctum Cultist'/82109, l='ServerLevel[world]', x=-1220.70, y=30.58, z=1886.28] died: Sanctum Cultist tried to swim in lava to escape jpbortolio
+[18:44:56] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/82115, l='ServerLevel[world]', x=-1227.65, y=36.00, z=1904.30] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:45:01] [Async-Tick-Pool-Thread-0/INFO]: Named entity Vindicator['Sanctum Inquisitor'/82126, l='ServerLevel[world]', x=-1228.02, y=36.42, z=1901.87] died: Sanctum Inquisitor tried to swim in lava
+[18:45:23] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/82125, l='ServerLevel[world]', x=-1245.30, y=36.00, z=1888.51] died: Sanctum Cultist was slain by jpbortolio using [Daybreaker]
+[18:45:47] [Async-Tick-Pool-Thread-3/INFO]: jpbortolio was slain by Sanctum Inquisitor
+[18:45:55] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/82128, l='ServerLevel[world]', x=-1225.16, y=36.75, z=1906.91] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:45:59] [Async-Tick-Pool-Thread-0/INFO]: jpbortolio was slain by Sanctum Inquisitor
+[18:46:22] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=434, y=84, z=-1237} BlockPos{x=434, y=84, z=-1238}
+[18:46:27] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/82129, l='ServerLevel[world]', x=-1218.86, y=36.00, z=1920.21] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:46:40] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/80606, l='ServerLevel[world]', x=-1204.01, y=36.00, z=1923.44] died: Sanctum Inquisitor was shot by jpbortolio
+[18:47:30] [Server thread/INFO]: Named entity Evoker['Sanctum Ritualist'/82116, l='ServerLevel[world]', x=-1236.70, y=37.00, z=1921.70] died: Sanctum Ritualist was slain by jpbortolio using [Daybreaker]
+[18:47:33] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/82117, l='ServerLevel[world]', x=-1230.30, y=36.00, z=1921.70] died: Sanctum Cultist was slain by jpbortolio using [Daybreaker]
+[18:47:47] [Async-Tick-Pool-Thread-0/INFO]: jpbortolio was slain by Vex
+[18:48:00] [Async-Tick-Pool-Thread-3/INFO]: jpbortolio was slain by Sanctum Inquisitor
+[18:48:28] [Server thread/INFO]: Named entity Vindicator['Sanctum Inquisitor'/82130, l='ServerLevel[world]', x=-1227.17, y=36.00, z=1909.68] died: Sanctum Inquisitor was slain by jpbortolio using [Daybreaker]
+[18:48:53] [Server thread/INFO]: Named entity Pillager['Sanctum Cultist'/82110, l='ServerLevel[world]', x=-1226.70, y=31.00, z=1928.70] died: Sanctum Cultist was slain by jpbortolio using [Daybreaker]
+[18:49:07] [Async-Tick-Pool-Thread-2/INFO]: Named entity Vindicator['Sanctum Inquisitor'/80589, l='ServerLevel[world]', x=-1241.56, y=30.75, z=1903.50] died: Sanctum Inquisitor tried to swim in lava to escape jpbortolio
+[18:49:36] [Server thread/INFO]: <Kadu_xp2> o jp
+[18:49:39] [Server thread/INFO]: <jpbortolio> diga
+[18:49:46] [Server thread/INFO]: <Kadu_xp2> ta bizarro meu nether
+[18:49:54] [Server thread/INFO]: <Kadu_xp2> eu so apareço no bedrock
+[18:50:01] [Server thread/INFO]: <Kadu_xp2> independente onde eu faça
+[18:50:19] [Server thread/INFO]: <jpbortolio> qual a altura do portal no overworld?
+[18:52:00] [Server thread/INFO]: <Kadu_xp2> qr saber o do section-relative?
+[18:52:05] [Server thread/INFO]: <Kadu_xp2> ou das cord
+[18:52:09] [Server thread/INFO]: <jpbortolio> cord
+[18:52:47] [Server thread/INFO]: <Kadu_xp2> X=410.561 Y=69.00000 Z= -1258.61
+[18:52:57] [Server thread/INFO]: <jpbortolio> estranho
+[18:53:00] [Server thread/INFO]: <Kadu_xp2> ent
+[18:53:27] [Async-Tick-Pool-Thread-3/INFO]: Named entity Pillager['Sanctum Cultist'/82108, l='ServerLevel[world]', x=-1222.10, y=30.21, z=1887.80] died: Sanctum Cultist tried to swim in lava to escape jpbortolio
+[18:54:28] [Server thread/INFO]: <Kadu_xp2> consegui entra no nether
+[18:54:31] [Server thread/INFO]: <jpbortolio> boa
+[18:54:35] [Server thread/INFO]: <Kadu_xp2> por uma brecha na bedrock
+[18:54:43] [Server thread/INFO]: <Kadu_xp2> q tinha uma lkinnha de boloco dso nether
+[18:54:45] [Server thread/INFO]: <Kadu_xp2> slk
+[18:56:48] [Server thread/INFO]: Kadu_xp2 was doomed to fall by Ghast
+[18:57:41] [Server thread/INFO]: Kadu_xp2 was doomed to fall by Ghast
+[19:03:11] [Server thread/INFO]: Kadu_xp2 lost connection: Disconnected
+[19:03:11] [Server thread/INFO]: Kadu_xp2 left the game
+[19:03:39] [c2me-worker-1/ERROR]: Block-attached entity at invalid position: BlockPos{x=372, y=120, z=-293}
+[19:05:45] [Server thread/INFO]: jpbortolio has made the advancement [Rescue Mission]
+[19:08:57] [Server thread/INFO]: Named entity Slime['Toxic Slime'/94089, l='ServerLevel[world]', x=-1346.15, y=42.53, z=2462.48] died: Toxic Slime was slain by jpbortolio using [Daybreaker]
+[19:10:32] [Server thread/INFO]: Named entity WitherSkeleton['Radiation Director'/93699, l='ServerLevel[world]', x=-1426.49, y=33.00, z=2572.34] died: Radiation Director was slain by jpbortolio using [Daybreaker]
+[19:11:00] [Server thread/INFO]: Named entity Slime['Toxic Slime'/94055, l='ServerLevel[world]', x=-1416.62, y=-20.00, z=2475.33] died: Toxic Slime was killed
+[19:11:04] [Server thread/INFO]: Named entity Slime['Toxic Slime'/94081, l='ServerLevel[world]', x=-1376.42, y=-20.00, z=2475.53] died: Toxic Slime was killed
+[19:11:05] [Server thread/INFO]: Named entity Slime['Toxic Slime'/94091, l='ServerLevel[world]', x=-1378.09, y=-20.00, z=2506.77] died: Toxic Slime was killed
+[19:11:53] [Server thread/INFO]: Named entity Slime['Toxic Slime'/94636, l='ServerLevel[world]', x=-1374.65, y=-20.00, z=2526.70] died: Toxic Slime was killed
+[19:12:22] [Server thread/INFO]: Named entity Ghast['Ghast Sentry'/93778, l='ServerLevel[world]', x=-1379.59, y=46.03, z=2582.00] died: Ghast Sentry was shot by jpbortolio
+[19:12:57] [Server thread/INFO]: Named entity Slime['Toxic Slime'/95047, l='ServerLevel[world]', x=-1386.53, y=33.80, z=2554.61] died: Toxic Slime was slain by jpbortolio using [Daybreaker]
+[19:13:01] [Server thread/INFO]: Named entity Slime['Toxic Slime'/94949, l='ServerLevel[world]', x=-1408.59, y=-20.00, z=2529.94] died: Toxic Slime was killed
+[19:13:01] [Server thread/INFO]: Named entity Slime['Toxic Slime'/94951, l='ServerLevel[world]', x=-1440.40, y=-20.00, z=2582.74] died: Toxic Slime was killed
+[19:13:28] [Server thread/INFO]: Named entity Slime['Toxic Slime'/95069, l='ServerLevel[world]', x=-1427.10, y=-20.00, z=2652.56] died: Toxic Slime was killed
+[19:13:41] [Server thread/INFO]: Named entity Slime['Toxic Slime'/95127, l='ServerLevel[world]', x=-1359.26, y=-20.00, z=2555.26] died: Toxic Slime was killed
+[19:14:41] [Server thread/INFO]: Named entity Slime['Toxic Slime'/95309, l='ServerLevel[world]', x=-1412.92, y=-20.00, z=2678.91] died: Toxic Slime was killed
+[19:14:51] [Server thread/INFO]: Named entity Slime['Toxic Slime'/95372, l='ServerLevel[world]', x=-1350.26, y=-20.00, z=2596.74] died: Toxic Slime was killed
+[19:15:14] [Server thread/INFO]: Named entity Slime['Toxic Slime'/95447, l='ServerLevel[world]', x=-1507.74, y=-20.00, z=2611.74] died: Toxic Slime was killed
+[19:15:17] [Server thread/INFO]: Named entity Slime['Toxic Slime'/95472, l='ServerLevel[world]', x=-1394.20, y=-20.00, z=2551.75] died: Toxic Slime was killed
+[19:16:38] [Server thread/INFO]: Named entity Slime['Toxic Slime'/95757, l='ServerLevel[world]', x=-1375.14, y=-20.00, z=2634.37] died: Toxic Slime was killed
+[19:16:46] [Server thread/INFO]: jpbortolio lost connection: Timed out
+[19:16:46] [Server thread/INFO]: jpbortolio left the game
+[19:17:46] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[19:19:42] [Server thread/INFO]: jpbortolio (fa41056a-677b-3c0f-ae03-e712fa43caf2) lost connection: Timed out
+[19:20:47] [Server thread/INFO]: jpbortolio (fa41056a-677b-3c0f-ae03-e712fa43caf2) lost connection: Disconnected
+[19:54:17] [SkinRestorer-Fetch-20/WARN]: Failed to fetch skin 'mojang:Kadu_xp2'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[19:54:23] [Server thread/INFO]: Kadu_xp2[/127.109.238.176:32881] logged in with entity id 96435 at (375.36770140046104, 73.0, -1226.6371403368908)
+[19:54:23] [Server thread/INFO]: Kadu_xp2 joined the game
+[20:00:54] [Server thread/INFO]: Kadu_xp2 lost connection: Timed out
+[20:00:54] [Server thread/INFO]: Kadu_xp2 left the game
+[20:01:45] [SkinRestorer-Fetch-21/WARN]: Failed to fetch skin 'mojang:Kadu_xp2'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[20:01:48] [Server thread/INFO]: Kadu_xp2[/127.54.187.192:60399] logged in with entity id 97899 at (451.63779683531243, 134.0, -1185.99061570673)
+[20:01:48] [Server thread/INFO]: Kadu_xp2 joined the game
+[20:07:48] [Server thread/INFO]: Kadu_xp2 lost connection: Timed out
+[20:07:48] [Server thread/INFO]: Kadu_xp2 left the game
+[20:08:23] [SkinRestorer-Fetch-22/WARN]: Failed to fetch skin 'mojang:Kadu_xp2'
+java.lang.IllegalStateException: not found
+	at knot//net.lionarius.skinrestorer.util.WebUtils.throwOnClientErrors(WebUtils.java:141)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.YggdrasilSkinProvider.getProfile(YggdrasilSkinProvider.java:52)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.access$100(MojangSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider$1.findProfileByName(MojangSkinProvider.java:58)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.lookupGameProfile(CachedUserNameToIdResolver.java:73)
+	at knot//net.minecraft.server.players.CachedUserNameToIdResolver.get(CachedUserNameToIdResolver.java:134)
+	at knot//net.lionarius.skinrestorer.skin.provider.builtin.MojangSkinProvider.resolveUuid(MojangSkinProvider.java:89)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:63)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.ProfileSkinProvider.getCacheKey(ProfileSkinProvider.java:19)
+	at knot//net.lionarius.skinrestorer.skin.provider.base.AbstractSkinProvider.fetchSkin(AbstractSkinProvider.java:52)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$skinrestorer$fetchSkin$0$1(ServerLoginPacketListenerImpl.java:1641)
+	at java.base/java.util.Optional.map(Optional.java:260)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.skinrestorer$fetchSkin(ServerLoginPacketListenerImpl.java:1641)
+	at knot//net.minecraft.server.network.ServerLoginPacketListenerImpl.mdbd02ae$skinrestorer$lambda$waitForSkin$0$4(ServerLoginPacketListenerImpl.java:1597)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[20:08:26] [Server thread/INFO]: Kadu_xp2[/127.54.187.192:54525] logged in with entity id 99146 at (-16.01503991249748, 45.24918707874468, -195.87528262095566)
+[20:08:26] [Server thread/INFO]: Kadu_xp2 joined the game
+[20:11:35] [Server thread/WARN]: Kadu_xp2 moved too quickly! -9.075104457765917,2.252203340253729,-3.8291271158527422
+[20:14:41] [Server thread/INFO]: Kadu_xp2 was shot by Skeleton
+[20:16:46] [Server thread/WARN]: Kadu_xp2 moved too quickly! 6.250948549663178,1.2491870787446828,-7.777728022434957
+[20:17:11] [Server thread/INFO]: Kadu_xp2 lost connection: Disconnected
+[20:17:11] [Server thread/INFO]: Kadu_xp2 left the game
+[20:17:28] [Server thread/INFO]: Kadu_xp2 (/127.54.187.192:50413) lost connection: Disconnected
+[20:18:11] [Server thread/INFO]: Server empty for 60 seconds, pausing
